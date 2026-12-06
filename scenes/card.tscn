@@ -1,0 +1,127 @@
+[gd_scene format=3 uid="uid://2n50i45cpvx3"]
+
+[ext_resource type="Script" uid="uid://b4q6db3puqv43" path="res://scripts/card.gd" id="1_d81rb"]
+[ext_resource type="Texture2D" uid="uid://w5gec0v16yo3" path="res://art/icon.svg" id="2_6u4wf"]
+[ext_resource type="AudioStream" uid="uid://73j7nex6sdvb" path="res://sounds/cardUseSound.wav" id="3_ktuci"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_uviv1"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_6u4wf")
+}],
+"loop": 1,
+"name": &"10d",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_6u4wf")
+}],
+"loop": 1,
+"name": &"2d",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_6u4wf")
+}],
+"loop": 1,
+"name": &"3d",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_6u4wf")
+}],
+"loop": 1,
+"name": &"4d",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_6u4wf")
+}],
+"loop": 1,
+"name": &"5d",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_6u4wf")
+}],
+"loop": 1,
+"name": &"6d",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_6u4wf")
+}],
+"loop": 1,
+"name": &"7d",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_6u4wf")
+}],
+"loop": 1,
+"name": &"8d",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_6u4wf")
+}],
+"loop": 1,
+"name": &"9d",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_6u4wf")
+}],
+"loop": 1,
+"name": &"Ad",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_6u4wf")
+}],
+"loop": 1,
+"name": &"Jd",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_6u4wf")
+}],
+"loop": 1,
+"name": &"Kd",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_6u4wf")
+}],
+"loop": 1,
+"name": &"Qd",
+"speed": 5.0
+}]
+
+[node name="card" type="Node2D" unique_id=1425678252 node_paths=PackedStringArray("audio_stream_player")]
+script = ExtResource("1_d81rb")
+audio_stream_player = NodePath("AudioStreamPlayer")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=431166239]
+sprite_frames = SubResource("SpriteFrames_uviv1")
+animation = &"Kd"
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="AnimatedSprite2D" unique_id=1793683468]
+root_node = NodePath("../..")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1486159254]
+stream = ExtResource("3_ktuci")
+volume_db = 14.448

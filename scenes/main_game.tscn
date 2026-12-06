@@ -1,0 +1,72 @@
+[gd_scene format=3 uid="uid://ciul4g6eapky5"]
+
+[ext_resource type="Script" uid="uid://ckxp1nfw5e2ys" path="res://scenes/main_game.gd" id="1_72e8q"]
+[ext_resource type="PackedScene" uid="uid://2n50i45cpvx3" path="res://scenes/card.tscn" id="1_s3esy"]
+[ext_resource type="Texture2D" uid="uid://w5gec0v16yo3" path="res://art/icon.svg" id="2_d2op2"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_4nlp0"]
+texture = ExtResource("2_d2op2")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_h42d7"]
+texture = ExtResource("2_d2op2")
+
+[node name="main game" type="Node2D" unique_id=782860308]
+position = Vector2(632, 336)
+script = ExtResource("1_72e8q")
+
+[node name="11 card max" type="Panel" parent="." unique_id=922819239]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -632.0
+offset_top = -336.0
+offset_right = 1288.0
+offset_bottom = 744.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_4nlp0")
+
+[node name="22 card max" type="Panel" parent="." unique_id=1671762829]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -630.0
+offset_top = -337.0
+offset_right = 1290.0
+offset_bottom = 743.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_h42d7")
+
+[node name="33 card max" type="Panel" parent="." unique_id=1861540084]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -630.0
+offset_top = -337.0
+offset_right = 1290.0
+offset_bottom = 743.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_h42d7")
+
+[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=336716842]
+offset_left = 147.0
+offset_top = -245.0
+offset_right = 507.0
+offset_bottom = -205.0
+text = "111111111111"
+metadata/_edit_use_anchors_ = true
+
+[node name="card" parent="." unique_id=1425678252 instance=ExtResource("1_s3esy")]
+position = Vector2(332, 259)
+
+[node name="Button" type="Button" parent="." unique_id=128169576]
+offset_left = 721.0
+offset_top = 111.0
+offset_right = 917.0
+offset_bottom = 203.0
+text = "sound"
+metadata/_edit_use_anchors_ = true
+
+[connection signal="pressed" from="Button" to="card" method="_on_button_pressed"]

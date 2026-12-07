@@ -15,5 +15,6 @@ func _process(delta: float) -> void:
 func _on_start_pressed() -> void:
 	get_tree().change_scene_to_file("res://scenes/main_menu.tscn")
 
-func _input(ui_cancel) -> void:
-	print("balls")
+func _input(event) -> void:
+	if event.is_action_pressed("ui_cancel"):
+		get_tree().quit()

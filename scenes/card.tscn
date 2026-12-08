@@ -1,14 +1,25 @@
-[gd_scene format=3 uid="uid://2n50i45cpvx3"]
+[gd_scene format=3 uid="uid://7g6wlaid17rv"]
 
-[ext_resource type="Script" uid="uid://b4q6db3puqv43" path="res://scripts/card.gd" id="1_d81rb"]
-[ext_resource type="Texture2D" uid="uid://w5gec0v16yo3" path="res://art/icon.svg" id="2_6u4wf"]
+[ext_resource type="Texture2D" uid="uid://cxhlsbt1amcau" path="res://art/diamonds/card 10d.png" id="2_xjciw"]
+[ext_resource type="Texture2D" uid="uid://xfo82snvofrm" path="res://art/diamonds/card 2d.png" id="3_54seb"]
 [ext_resource type="AudioStream" uid="uid://73j7nex6sdvb" path="res://sounds/cardUseSound.wav" id="3_ktuci"]
+[ext_resource type="Texture2D" uid="uid://35pht610ecna" path="res://art/diamonds/card 3d.png" id="4_v23hl"]
+[ext_resource type="Texture2D" uid="uid://bahnnjmcnh885" path="res://art/diamonds/card 4d.png" id="5_3ydx5"]
+[ext_resource type="Texture2D" uid="uid://iinnvk484kbi" path="res://art/diamonds/card 5d.png" id="6_xuy1i"]
+[ext_resource type="Texture2D" uid="uid://cjcg4qlj2ebx6" path="res://art/diamonds/card 6d.png" id="7_rywyy"]
+[ext_resource type="Texture2D" uid="uid://ci67p8e8nmov3" path="res://art/diamonds/card 7d.png" id="8_le4ky"]
+[ext_resource type="Texture2D" uid="uid://7sgjvuf6cqah" path="res://art/diamonds/card 8d.png" id="9_125j1"]
+[ext_resource type="Texture2D" uid="uid://ceedn1b7lbfw" path="res://art/diamonds/card 9d.png" id="10_b834i"]
+[ext_resource type="Texture2D" uid="uid://vxnai4nvwarf" path="res://art/diamonds/card Ad.png" id="11_07urr"]
+[ext_resource type="Texture2D" uid="uid://dxrm15x0twt8p" path="res://art/diamonds/card Jd.png" id="12_l85n3"]
+[ext_resource type="Texture2D" uid="uid://ul6m743l643b" path="res://art/diamonds/card Kd.png" id="13_0d501"]
+[ext_resource type="Texture2D" uid="uid://dwevotpfcdxmn" path="res://art/diamonds/card Qd.png" id="14_jye5o"]
 
-[sub_resource type="SpriteFrames" id="SpriteFrames_uviv1"]
+[sub_resource type="SpriteFrames" id="SpriteFrames_xip4d"]
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("2_6u4wf")
+"texture": ExtResource("2_xjciw")
 }],
 "loop": 1,
 "name": &"10d",
@@ -16,7 +27,7 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("2_6u4wf")
+"texture": ExtResource("3_54seb")
 }],
 "loop": 1,
 "name": &"2d",
@@ -24,7 +35,7 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("2_6u4wf")
+"texture": ExtResource("4_v23hl")
 }],
 "loop": 1,
 "name": &"3d",
@@ -32,7 +43,7 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("2_6u4wf")
+"texture": ExtResource("5_3ydx5")
 }],
 "loop": 1,
 "name": &"4d",
@@ -40,7 +51,7 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("2_6u4wf")
+"texture": ExtResource("6_xuy1i")
 }],
 "loop": 1,
 "name": &"5d",
@@ -48,7 +59,7 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("2_6u4wf")
+"texture": ExtResource("7_rywyy")
 }],
 "loop": 1,
 "name": &"6d",
@@ -56,7 +67,7 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("2_6u4wf")
+"texture": ExtResource("8_le4ky")
 }],
 "loop": 1,
 "name": &"7d",
@@ -64,7 +75,7 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("2_6u4wf")
+"texture": ExtResource("9_125j1")
 }],
 "loop": 1,
 "name": &"8d",
@@ -72,7 +83,7 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("2_6u4wf")
+"texture": ExtResource("10_b834i")
 }],
 "loop": 1,
 "name": &"9d",
@@ -80,7 +91,7 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("2_6u4wf")
+"texture": ExtResource("11_07urr")
 }],
 "loop": 1,
 "name": &"Ad",
@@ -88,7 +99,7 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("2_6u4wf")
+"texture": ExtResource("12_l85n3")
 }],
 "loop": 1,
 "name": &"Jd",
@@ -96,7 +107,7 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("2_6u4wf")
+"texture": ExtResource("13_0d501")
 }],
 "loop": 1,
 "name": &"Kd",
@@ -104,24 +115,24 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("2_6u4wf")
+"texture": ExtResource("14_jye5o")
 }],
 "loop": 1,
 "name": &"Qd",
 "speed": 5.0
 }]
 
-[node name="card" type="Node2D" unique_id=1425678252 node_paths=PackedStringArray("audio_stream_player")]
-script = ExtResource("1_d81rb")
-audio_stream_player = NodePath("AudioStreamPlayer")
+[node name="TextureButton" type="TextureButton" unique_id=1600352273]
+offset_right = 40.0
+offset_bottom = 40.0
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=431166239]
-sprite_frames = SubResource("SpriteFrames_uviv1")
-animation = &"Kd"
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=549304739]
+sprite_frames = SubResource("SpriteFrames_xip4d")
+animation = &"Qd"
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="AnimatedSprite2D" unique_id=1793683468]
+[node name="AnimationPlayer" type="AnimationPlayer" parent="AnimatedSprite2D" unique_id=2026905024]
 root_node = NodePath("../..")
 
-[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1486159254]
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1091032316]
 stream = ExtResource("3_ktuci")
 volume_db = 14.448

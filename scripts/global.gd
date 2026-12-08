@@ -1,5 +1,5 @@
 extends Node
 
-var deck := ["Ah", "2h"]
+var ownedCards := ["Ad", "2d"]
 var money := 0.0
 var cardMax := "11"

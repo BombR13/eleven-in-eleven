@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://ckxp1nfw5e2ys" path="res://scenes/main_game.gd" id="1_72e8q"]
 [ext_resource type="PackedScene" uid="uid://7g6wlaid17rv" path="res://scenes/card.tscn" id="1_s3esy"]
 [ext_resource type="Texture2D" uid="uid://w5gec0v16yo3" path="res://art/icon.svg" id="2_d2op2"]
+[ext_resource type="AudioStream" uid="uid://c1ylg31ix6ka6" path="res://sounds/GAME JAM_11Seconds.mp3" id="4_0rdsr"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_4nlp0"]
 texture = ExtResource("2_d2op2")
@@ -59,10 +60,6 @@ text = "11"
 metadata/_edit_use_anchors_ = true
 
 [node name="card" parent="." unique_id=1425678252 instance=ExtResource("1_s3esy")]
-offset_left = 332.0
-offset_top = 259.0
-offset_right = 372.0
-offset_bottom = 299.0
 
 [node name="Button" type="Button" parent="." unique_id=128169576]
 offset_left = 721.0
@@ -72,4 +69,21 @@ offset_bottom = 203.0
 text = "sound"
 metadata/_edit_use_anchors_ = true
 
-[connection signal="pressed" from="Button" to="card" method="_on_button_pressed"]
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=566846915]
+stream = ExtResource("4_0rdsr")
+
+[node name="Label" type="Label" parent="." unique_id=747161412]
+offset_left = 299.0
+offset_top = -165.0
+offset_right = 339.0
+offset_bottom = -142.0
+text = "0"
+
+[node name="Label2" type="Label" parent="." unique_id=1376925049]
+offset_left = 83.0
+offset_top = -164.0
+offset_right = 123.0
+offset_bottom = -141.0
+text = "11"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

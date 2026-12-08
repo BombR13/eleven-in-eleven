@@ -1,6 +1,5 @@
-extends Node2D
+extends TextureButton
 @export var audio_stream_player: AudioStreamPlayer
-
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -12,5 +11,5 @@ func _process(delta: float) -> void:
 	pass
 
 
-func _on_button_pressed() -> void:
+func _on_pressed() -> void:
 	audio_stream_player.play()

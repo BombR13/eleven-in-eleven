@@ -1,11 +1,13 @@
 extends Node2D
 
+@onready var card_sprites: AnimatedSprite2D = $"card sprites"
 @onready var rich_text_label: RichTextLabel = $RichTextLabel
 
+var amountOfTimer := 11.0
 var timer := 11.0
 var failed := false
-
-
+var points := 0
+var nextGoal := 11
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	if global.cardMax != "11":
@@ -17,6 +19,10 @@ func _ready() -> void:
 	
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _physics_process(delta: float) -> void:
+	if points == nextGoal:
+		timer = amountOfTimer
+		nextGoal = nextGoal*10+1
+		global.money += global.moneyPQ
 	if rich_text_label.focus_entered and failed == false:
 		timer -= 0.016666666666666
 	if timer <= 0:

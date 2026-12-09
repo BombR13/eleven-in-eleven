@@ -240,6 +240,8 @@ animations = [{
 "speed": 5.0
 }]
 
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_0uw8p"]
+
 [node name="card" type="Node2D" unique_id=1526398674 node_paths=PackedStringArray("audio_stream_player")]
 script = ExtResource("1_xjciw")
 audio_stream_player = NodePath("AudioStreamPlayer")
@@ -251,3 +253,13 @@ animation = &"Qs"
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1091032316]
 stream = ExtResource("3_ktuci")
 volume_db = 14.448
+
+[node name="Panel" type="Panel" parent="." unique_id=84101321]
+offset_left = -25.0
+offset_top = -35.0
+offset_right = 25.0
+offset_bottom = 35.0
+theme_override_styles/panel = SubResource("StyleBoxEmpty_0uw8p")
+
+[connection signal="mouse_entered" from="Panel" to="." method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="Panel" to="." method="_on_panel_mouse_exited"]

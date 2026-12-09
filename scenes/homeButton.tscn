@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://svi3e0ysrwik"]
+
+[ext_resource type="Script" uid="uid://c2owagayrn3a0" path="res://scripts/home_button.gd" id="1_fltyf"]
+
+[node name="Button" type="Button" unique_id=137493538]
+offset_right = 8.0
+offset_bottom = 8.0
+text = "home"
+script = ExtResource("1_fltyf")
+
+[connection signal="button_up" from="." to="." method="_on_button_up"]

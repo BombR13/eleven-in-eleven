@@ -12,17 +12,17 @@ texture = ExtResource("2_d2op2")
 texture = ExtResource("2_d2op2")
 
 [node name="main game" type="Node2D" unique_id=782860308]
-position = Vector2(632, 336)
+position = Vector2(-0.015625, 0.015625)
 script = ExtResource("1_72e8q")
 
 [node name="11 card max" type="Panel" parent="." unique_id=922819239]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = -632.0
-offset_top = -336.0
-offset_right = 1288.0
-offset_bottom = 744.0
+offset_left = 0.015625
+offset_top = -0.015625
+offset_right = 1920.0156
+offset_bottom = 1079.9844
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_styles/panel = SubResource("StyleBoxTexture_4nlp0")
@@ -31,59 +31,56 @@ theme_override_styles/panel = SubResource("StyleBoxTexture_4nlp0")
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = -630.0
-offset_top = -337.0
-offset_right = 1290.0
-offset_bottom = 743.0
+offset_left = 0.015625
+offset_top = -0.015625
+offset_right = 1920.0156
+offset_bottom = 1079.9844
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_styles/panel = SubResource("StyleBoxTexture_h42d7")
 
 [node name="33 card max" type="Panel" parent="." unique_id=1861540084]
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-offset_left = -630.0
-offset_top = -337.0
-offset_right = 1290.0
-offset_bottom = 743.0
-grow_horizontal = 2
-grow_vertical = 2
+offset_left = 0.015625
+offset_top = -0.015625
+offset_right = 1920.0156
+offset_bottom = 1079.9844
 theme_override_styles/panel = SubResource("StyleBoxTexture_h42d7")
 
 [node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=336716842]
-offset_left = 147.0
-offset_top = -245.0
-offset_right = 507.0
-offset_bottom = -205.0
+offset_left = 976.0156
+offset_top = 127.984375
+offset_right = 1336.0156
+offset_bottom = 167.98438
 text = "11"
 metadata/_edit_use_anchors_ = true
 
 [node name="card" parent="." unique_id=1425678252 instance=ExtResource("1_s3esy")]
+position = Vector2(831.0156, 545.9844)
 
 [node name="Button" type="Button" parent="." unique_id=128169576]
-offset_left = 721.0
-offset_top = 111.0
-offset_right = 917.0
-offset_bottom = 203.0
+offset_left = 1446.0156
+offset_top = 500.98438
+offset_right = 1642.0156
+offset_bottom = 592.9844
 text = "sound"
 metadata/_edit_use_anchors_ = true
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=566846915]
 stream = ExtResource("4_0rdsr")
+volume_db = -10.0
 
 [node name="Label" type="Label" parent="." unique_id=747161412]
-offset_left = 299.0
-offset_top = -165.0
-offset_right = 339.0
-offset_bottom = -142.0
+offset_left = 1190.0156
+offset_top = 207.98438
+offset_right = 1230.0156
+offset_bottom = 230.98438
 text = "0"
 
 [node name="Label2" type="Label" parent="." unique_id=1376925049]
-offset_left = 83.0
-offset_top = -164.0
-offset_right = 123.0
-offset_bottom = -141.0
+offset_left = 773.0156
+offset_top = 219.98438
+offset_right = 813.0156
+offset_bottom = 242.98438
 text = "11"
 
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

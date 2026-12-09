@@ -28,4 +28,12 @@ theme_override_fonts/font = ExtResource("1_l6cm7")
 theme_override_font_sizes/font_size = 50
 text = "start run"
 
+[node name="Label" type="Label" parent="." unique_id=675559865]
+layout_mode = 0
+offset_left = 496.0
+offset_top = 22.0
+offset_right = 609.0
+offset_bottom = 73.0
+text = "money"
+
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

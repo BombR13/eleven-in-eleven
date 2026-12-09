@@ -6,11 +6,19 @@ extends Node2D
 @onready var label: Label = $Label
 @onready var label_2: Label = $Label2
 
+@export var FailButton = preload("res://scenes/homeButton.tscn")
+
 var amountOfTimer := 11.0
 var timer := 11.0
 var failed := false
 var points := 0
 var nextGoal := 11
+
+func spawnFailButton():
+	var obj = FailButton.instantiate()
+	obj.position = Vector2i(910, 540)
+	add_child(obj)
+
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	if global.cardMax != "11":
@@ -28,13 +36,19 @@ func _physics_process(delta: float) -> void:
 		timer = amountOfTimer
 		nextGoal = nextGoal*10+1
 		global.money += global.moneyPQ
+	
 	if rich_text_label.focus_entered and failed == false:
 		timer -= 0.016666666666666
+	
 	if timer <= 0:
 		failed = true
-	rich_text_label.text = str(round(timer))
-	label.text = str(points)
-	label_2.text = str(nextGoal)
+	
+	if failed == true:
+		spawnFailButton()
+	
+	rich_text_label.text = "timer: " + str(round(timer))
+	label.text = "points: " + str(points)
+	label_2.text = "goal: " + str(nextGoal)
 
 
 func _on_button_pressed() -> void:

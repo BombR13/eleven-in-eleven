@@ -252,7 +252,7 @@ animation = &"Qs"
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1091032316]
 stream = ExtResource("3_ktuci")
-volume_db = 14.448
+volume_db = 16.0
 
 [node name="Panel" type="Panel" parent="." unique_id=84101321]
 offset_left = -25.0

@@ -67,7 +67,7 @@ metadata/_edit_use_anchors_ = true
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=566846915]
 stream = ExtResource("4_0rdsr")
-volume_db = -10.0
+volume_db = -5.0
 
 [node name="Label" type="Label" parent="." unique_id=747161412]
 offset_left = 1190.0156

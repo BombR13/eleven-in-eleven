@@ -1,42 +1,84 @@
 [gd_scene format=3 uid="uid://7g6wlaid17rv"]
 
 [ext_resource type="Script" uid="uid://c8mxda8yelosv" path="res://scripts/card.gd" id="1_xjciw"]
+[ext_resource type="Texture2D" uid="uid://bywfoe2vrjn4s" path="res://art/clubs/card 10c.png" id="2_i5v2s"]
 [ext_resource type="Texture2D" uid="uid://cxhlsbt1amcau" path="res://art/diamonds/card 10d.png" id="2_xjciw"]
 [ext_resource type="Texture2D" uid="uid://bay16ek7fojwp" path="res://art/spades/card 10s.png" id="3_0uw8p"]
 [ext_resource type="Texture2D" uid="uid://xfo82snvofrm" path="res://art/diamonds/card 2d.png" id="3_54seb"]
 [ext_resource type="AudioStream" uid="uid://73j7nex6sdvb" path="res://sounds/cardUseSound.wav" id="3_ktuci"]
+[ext_resource type="Texture2D" uid="uid://f7vlx0hjh1r3" path="res://art/hearts/card 10h.png" id="3_td3mm"]
 [ext_resource type="Texture2D" uid="uid://35pht610ecna" path="res://art/diamonds/card 3d.png" id="4_v23hl"]
 [ext_resource type="Texture2D" uid="uid://bahnnjmcnh885" path="res://art/diamonds/card 4d.png" id="5_3ydx5"]
 [ext_resource type="Texture2D" uid="uid://bvwc8fktga3t1" path="res://art/spades/card 2s.png" id="5_yof7m"]
+[ext_resource type="Texture2D" uid="uid://dpgr6ggmlloae" path="res://art/hearts/card 2h.png" id="6_4wwa5"]
+[ext_resource type="Texture2D" uid="uid://bnwi1mwhreign" path="res://art/clubs/card 2c.png" id="6_5i27o"]
 [ext_resource type="Texture2D" uid="uid://iinnvk484kbi" path="res://art/diamonds/card 5d.png" id="6_xuy1i"]
 [ext_resource type="Texture2D" uid="uid://cjcg4qlj2ebx6" path="res://art/diamonds/card 6d.png" id="7_rywyy"]
 [ext_resource type="Texture2D" uid="uid://88eo0nj74yn1" path="res://art/spades/card 3s.png" id="7_s4f1a"]
 [ext_resource type="Texture2D" uid="uid://ci67p8e8nmov3" path="res://art/diamonds/card 7d.png" id="8_le4ky"]
 [ext_resource type="Texture2D" uid="uid://7sgjvuf6cqah" path="res://art/diamonds/card 8d.png" id="9_125j1"]
+[ext_resource type="Texture2D" uid="uid://blwwuno7njoas" path="res://art/hearts/card 3h.png" id="9_ahiq2"]
 [ext_resource type="Texture2D" uid="uid://flv3juesle1l" path="res://art/spades/card 4s.png" id="9_s05jc"]
 [ext_resource type="Texture2D" uid="uid://ceedn1b7lbfw" path="res://art/diamonds/card 9d.png" id="10_b834i"]
+[ext_resource type="Texture2D" uid="uid://dq0nkw86m8ft4" path="res://art/clubs/card 3c.png" id="10_j7avg"]
 [ext_resource type="Texture2D" uid="uid://bpc2n761d06mg" path="res://art/spades/card 5s.png" id="11_5jtkw"]
 [ext_resource type="Texture2D" uid="uid://vxnai4nvwarf" path="res://art/diamonds/card Ad.png" id="11_07urr"]
+[ext_resource type="Texture2D" uid="uid://djc2oihq8e0s" path="res://art/hearts/card 4h.png" id="12_443pj"]
 [ext_resource type="Texture2D" uid="uid://dxrm15x0twt8p" path="res://art/diamonds/card Jd.png" id="12_l85n3"]
 [ext_resource type="Texture2D" uid="uid://ul6m743l643b" path="res://art/diamonds/card Kd.png" id="13_0d501"]
 [ext_resource type="Texture2D" uid="uid://f30gq2s6mpjc" path="res://art/spades/card 6s.png" id="13_4bydv"]
+[ext_resource type="Texture2D" uid="uid://chgluy7n4d5ml" path="res://art/clubs/card 4c.png" id="14_17cq0"]
 [ext_resource type="Texture2D" uid="uid://dwevotpfcdxmn" path="res://art/diamonds/card Qd.png" id="14_jye5o"]
 [ext_resource type="Texture2D" uid="uid://plae0rw7nw5j" path="res://art/spades/card 7s.png" id="15_2xgn1"]
+[ext_resource type="Texture2D" uid="uid://cxn1imdid6gsa" path="res://art/hearts/card 5h.png" id="15_5267i"]
 [ext_resource type="Texture2D" uid="uid://oudx67yutpp7" path="res://art/spades/card 8s.png" id="17_khodh"]
+[ext_resource type="Texture2D" uid="uid://dwal5pfwyisnr" path="res://art/clubs/card 5c.png" id="18_fg4qf"]
+[ext_resource type="Texture2D" uid="uid://b5yf5xdfmb63v" path="res://art/hearts/card 6h.png" id="18_h2kh0"]
 [ext_resource type="Texture2D" uid="uid://dkv7owre7dd7q" path="res://art/spades/card 9s.png" id="19_io472"]
 [ext_resource type="Texture2D" uid="uid://dddngkj72obm8" path="res://art/spades/card As.png" id="21_6ymqw"]
+[ext_resource type="Texture2D" uid="uid://dc7jwmsf368uy" path="res://art/hearts/card 7h.png" id="21_baheg"]
+[ext_resource type="Texture2D" uid="uid://052chew1ybs" path="res://art/clubs/card 6c.png" id="22_01co5"]
 [ext_resource type="Texture2D" uid="uid://5skkf07ynn48" path="res://art/spades/card Js.png" id="23_sve0p"]
+[ext_resource type="Texture2D" uid="uid://cka23qfcmns4s" path="res://art/hearts/card 8h.png" id="24_6b2o8"]
 [ext_resource type="Texture2D" uid="uid://dkbn65kr8pyq5" path="res://art/spades/card Ks.png" id="25_4yemd"]
+[ext_resource type="Texture2D" uid="uid://cbn2x3wgtpsvp" path="res://art/clubs/card 7c.png" id="26_p7a8s"]
+[ext_resource type="Texture2D" uid="uid://34r6kfpit2br" path="res://art/hearts/card 9h.png" id="27_j3638"]
 [ext_resource type="Texture2D" uid="uid://by526ttjs17hj" path="res://art/spades/card Qs.png" id="27_toyc6"]
+[ext_resource type="Texture2D" uid="uid://dexebe6p4mk3i" path="res://art/hearts/card Ah.png" id="30_e7i1g"]
+[ext_resource type="Texture2D" uid="uid://bamayuoo0wb77" path="res://art/clubs/card 8c.png" id="30_pskt6"]
+[ext_resource type="Texture2D" uid="uid://dyursbxyr8uln" path="res://art/hearts/card Jh.png" id="33_65htv"]
+[ext_resource type="Texture2D" uid="uid://cfnts1v0nruq3" path="res://art/clubs/card 9c.png" id="34_0m3vr"]
+[ext_resource type="Texture2D" uid="uid://3br1n5efucs3" path="res://art/hearts/card Kh.png" id="36_qug21"]
+[ext_resource type="Texture2D" uid="uid://bxh2hjflkusq6" path="res://art/clubs/card Ac.png" id="38_2subc"]
+[ext_resource type="Texture2D" uid="uid://dab4m6qmgglw3" path="res://art/hearts/card Qh.png" id="39_lx7rd"]
+[ext_resource type="Texture2D" uid="uid://x88t6ceq4yxk" path="res://art/clubs/card Jc.png" id="42_lwijf"]
+[ext_resource type="Texture2D" uid="uid://dsknhqdsge2pv" path="res://art/clubs/card Kc.png" id="46_rwek5"]
+[ext_resource type="Texture2D" uid="uid://bfamhdud3wtlc" path="res://art/clubs/card Qc.png" id="50_6wn2k"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_xip4d"]
 animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_i5v2s")
+}],
+"loop": 1,
+"name": &"10c",
+"speed": 5.0
+}, {
 "frames": [{
 "duration": 1.0,
 "texture": ExtResource("2_xjciw")
 }],
 "loop": 1,
 "name": &"10d",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_td3mm")
+}],
+"loop": 1,
+"name": &"10h",
 "speed": 5.0
 }, {
 "frames": [{
@@ -49,10 +91,26 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
+"texture": ExtResource("6_5i27o")
+}],
+"loop": 1,
+"name": &"2c",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
 "texture": ExtResource("3_54seb")
 }],
 "loop": 1,
 "name": &"2d",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_4wwa5")
+}],
+"loop": 1,
+"name": &"2h",
 "speed": 5.0
 }, {
 "frames": [{
@@ -65,10 +123,26 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
+"texture": ExtResource("10_j7avg")
+}],
+"loop": 1,
+"name": &"3c",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
 "texture": ExtResource("4_v23hl")
 }],
 "loop": 1,
 "name": &"3d",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("9_ahiq2")
+}],
+"loop": 1,
+"name": &"3h",
 "speed": 5.0
 }, {
 "frames": [{
@@ -81,10 +155,26 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
+"texture": ExtResource("14_17cq0")
+}],
+"loop": 1,
+"name": &"4c",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
 "texture": ExtResource("5_3ydx5")
 }],
 "loop": 1,
 "name": &"4d",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("12_443pj")
+}],
+"loop": 1,
+"name": &"4h",
 "speed": 5.0
 }, {
 "frames": [{
@@ -97,10 +187,26 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
+"texture": ExtResource("18_fg4qf")
+}],
+"loop": 1,
+"name": &"5c",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
 "texture": ExtResource("6_xuy1i")
 }],
 "loop": 1,
 "name": &"5d",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("15_5267i")
+}],
+"loop": 1,
+"name": &"5h",
 "speed": 5.0
 }, {
 "frames": [{
@@ -113,10 +219,26 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
+"texture": ExtResource("22_01co5")
+}],
+"loop": 1,
+"name": &"6c",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
 "texture": ExtResource("7_rywyy")
 }],
 "loop": 1,
 "name": &"6d",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("18_h2kh0")
+}],
+"loop": 1,
+"name": &"6h",
 "speed": 5.0
 }, {
 "frames": [{
@@ -129,10 +251,26 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
+"texture": ExtResource("26_p7a8s")
+}],
+"loop": 1,
+"name": &"7c",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
 "texture": ExtResource("8_le4ky")
 }],
 "loop": 1,
 "name": &"7d",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("21_baheg")
+}],
+"loop": 1,
+"name": &"7h",
 "speed": 5.0
 }, {
 "frames": [{
@@ -145,10 +283,26 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
+"texture": ExtResource("30_pskt6")
+}],
+"loop": 1,
+"name": &"8c",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
 "texture": ExtResource("9_125j1")
 }],
 "loop": 1,
 "name": &"8d",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("24_6b2o8")
+}],
+"loop": 1,
+"name": &"8h",
 "speed": 5.0
 }, {
 "frames": [{
@@ -161,10 +315,26 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
+"texture": ExtResource("34_0m3vr")
+}],
+"loop": 1,
+"name": &"9c",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
 "texture": ExtResource("10_b834i")
 }],
 "loop": 1,
 "name": &"9d",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("27_j3638")
+}],
+"loop": 1,
+"name": &"9h",
 "speed": 5.0
 }, {
 "frames": [{
@@ -177,10 +347,26 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
+"texture": ExtResource("38_2subc")
+}],
+"loop": 1,
+"name": &"Ac",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
 "texture": ExtResource("11_07urr")
 }],
 "loop": 1,
 "name": &"Ad",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("30_e7i1g")
+}],
+"loop": 1,
+"name": &"Ah",
 "speed": 5.0
 }, {
 "frames": [{
@@ -193,10 +379,26 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
+"texture": ExtResource("42_lwijf")
+}],
+"loop": 1,
+"name": &"Jc",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
 "texture": ExtResource("12_l85n3")
 }],
 "loop": 1,
 "name": &"Jd",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("33_65htv")
+}],
+"loop": 1,
+"name": &"Jh",
 "speed": 5.0
 }, {
 "frames": [{
@@ -209,10 +411,26 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
+"texture": ExtResource("46_rwek5")
+}],
+"loop": 1,
+"name": &"Kc",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
 "texture": ExtResource("13_0d501")
 }],
 "loop": 1,
 "name": &"Kd",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("36_qug21")
+}],
+"loop": 1,
+"name": &"Kh",
 "speed": 5.0
 }, {
 "frames": [{
@@ -225,10 +443,26 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
+"texture": ExtResource("50_6wn2k")
+}],
+"loop": 1,
+"name": &"Qc",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
 "texture": ExtResource("14_jye5o")
 }],
 "loop": 1,
 "name": &"Qd",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("39_lx7rd")
+}],
+"loop": 1,
+"name": &"Qh",
 "speed": 5.0
 }, {
 "frames": [{
@@ -248,7 +482,7 @@ audio_stream_player = NodePath("AudioStreamPlayer")
 
 [node name="card sprites" type="AnimatedSprite2D" parent="." unique_id=549304739]
 sprite_frames = SubResource("SpriteFrames_xip4d")
-animation = &"Qs"
+animation = &"Qc"
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1091032316]
 stream = ExtResource("3_ktuci")

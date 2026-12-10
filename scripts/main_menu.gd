@@ -2,12 +2,13 @@ extends Control
 
 @onready var label: Label = $Label
 @onready var start_button: Button = $"start button"
+@onready var v_scroll_bar: VScrollBar = $VScrollBar
 
 var deckBuilderOpen = false
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	pass # Replace with function body.
+	v_scroll_bar.hide()
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
@@ -23,3 +24,4 @@ func _on_button_pressed() -> void:
 func _on_button_2_button_up() -> void:
 	start_button.hide()
 	label.hide()
+	v_scroll_bar.show()

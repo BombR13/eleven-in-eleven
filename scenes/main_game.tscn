@@ -3,10 +3,11 @@
 [ext_resource type="Script" uid="uid://ckxp1nfw5e2ys" path="res://scenes/main_game.gd" id="1_72e8q"]
 [ext_resource type="PackedScene" uid="uid://7g6wlaid17rv" path="res://scenes/card.tscn" id="1_s3esy"]
 [ext_resource type="Texture2D" uid="uid://w5gec0v16yo3" path="res://art/icon.svg" id="2_d2op2"]
+[ext_resource type="Texture2D" uid="uid://dng1jtqtcslfy" path="res://art/11 card max.png" id="2_ipu61"]
 [ext_resource type="AudioStream" uid="uid://c1ylg31ix6ka6" path="res://sounds/GAME JAM_11Seconds.mp3" id="4_0rdsr"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_4nlp0"]
-texture = ExtResource("2_d2op2")
+texture = ExtResource("2_ipu61")
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_h42d7"]
 texture = ExtResource("2_d2op2")

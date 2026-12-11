@@ -476,7 +476,9 @@ animations = [{
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_0uw8p"]
 
-[node name="card" type="Node2D" unique_id=1526398674 node_paths=PackedStringArray("audio_stream_player")]
+[node name="card" type="Control" unique_id=706294993 node_paths=PackedStringArray("audio_stream_player")]
+layout_mode = 3
+anchors_preset = 0
 script = ExtResource("1_xjciw")
 audio_stream_player = NodePath("AudioStreamPlayer")
 
@@ -489,6 +491,7 @@ stream = ExtResource("3_ktuci")
 volume_db = 16.0
 
 [node name="Panel" type="Panel" parent="." unique_id=84101321]
+layout_mode = 0
 offset_left = -25.0
 offset_top = -35.0
 offset_right = 25.0

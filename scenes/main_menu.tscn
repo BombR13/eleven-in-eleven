@@ -2,6 +2,59 @@
 
 [ext_resource type="Script" uid="uid://cy07qdsv3113l" path="res://scripts/main_menu.gd" id="1_ekxnf"]
 [ext_resource type="FontFile" uid="uid://dcfhxljtypg2o" path="res://PixeloidSans.ttf" id="1_l6cm7"]
+[ext_resource type="Texture2D" uid="uid://dexebe6p4mk3i" path="res://art/hearts/card Ah.png" id="3_7b55j"]
+[ext_resource type="Texture2D" uid="uid://dpgr6ggmlloae" path="res://art/hearts/card 2h.png" id="4_5pajh"]
+[ext_resource type="Texture2D" uid="uid://blwwuno7njoas" path="res://art/hearts/card 3h.png" id="5_j7ex8"]
+[ext_resource type="Texture2D" uid="uid://djc2oihq8e0s" path="res://art/hearts/card 4h.png" id="6_a8gd2"]
+[ext_resource type="Texture2D" uid="uid://cxn1imdid6gsa" path="res://art/hearts/card 5h.png" id="7_hstxw"]
+[ext_resource type="Texture2D" uid="uid://b5yf5xdfmb63v" path="res://art/hearts/card 6h.png" id="8_8egab"]
+[ext_resource type="Texture2D" uid="uid://dc7jwmsf368uy" path="res://art/hearts/card 7h.png" id="9_gw5y6"]
+[ext_resource type="Texture2D" uid="uid://cka23qfcmns4s" path="res://art/hearts/card 8h.png" id="10_svtp6"]
+[ext_resource type="Texture2D" uid="uid://34r6kfpit2br" path="res://art/hearts/card 9h.png" id="11_1dfpl"]
+[ext_resource type="Texture2D" uid="uid://f7vlx0hjh1r3" path="res://art/hearts/card 10h.png" id="12_qywvv"]
+[ext_resource type="Texture2D" uid="uid://dyursbxyr8uln" path="res://art/hearts/card Jh.png" id="13_3wgol"]
+[ext_resource type="Texture2D" uid="uid://dab4m6qmgglw3" path="res://art/hearts/card Qh.png" id="14_1acrt"]
+[ext_resource type="Texture2D" uid="uid://3br1n5efucs3" path="res://art/hearts/card Kh.png" id="15_vr8o3"]
+[ext_resource type="Texture2D" uid="uid://dddngkj72obm8" path="res://art/spades/card As.png" id="16_yxnar"]
+[ext_resource type="Texture2D" uid="uid://bvwc8fktga3t1" path="res://art/spades/card 2s.png" id="17_eku7s"]
+[ext_resource type="Texture2D" uid="uid://88eo0nj74yn1" path="res://art/spades/card 3s.png" id="18_c6nra"]
+[ext_resource type="Texture2D" uid="uid://flv3juesle1l" path="res://art/spades/card 4s.png" id="19_qw82i"]
+[ext_resource type="Texture2D" uid="uid://bpc2n761d06mg" path="res://art/spades/card 5s.png" id="20_1468l"]
+[ext_resource type="Texture2D" uid="uid://f30gq2s6mpjc" path="res://art/spades/card 6s.png" id="21_01xyg"]
+[ext_resource type="Texture2D" uid="uid://plae0rw7nw5j" path="res://art/spades/card 7s.png" id="22_764ux"]
+[ext_resource type="Texture2D" uid="uid://oudx67yutpp7" path="res://art/spades/card 8s.png" id="23_wadof"]
+[ext_resource type="Texture2D" uid="uid://dkv7owre7dd7q" path="res://art/spades/card 9s.png" id="24_b4jiv"]
+[ext_resource type="Texture2D" uid="uid://bay16ek7fojwp" path="res://art/spades/card 10s.png" id="25_68b7m"]
+[ext_resource type="Texture2D" uid="uid://5skkf07ynn48" path="res://art/spades/card Js.png" id="26_vanrq"]
+[ext_resource type="Texture2D" uid="uid://by526ttjs17hj" path="res://art/spades/card Qs.png" id="27_ybca7"]
+[ext_resource type="Texture2D" uid="uid://dkbn65kr8pyq5" path="res://art/spades/card Ks.png" id="28_k5xsf"]
+[ext_resource type="Texture2D" uid="uid://bxh2hjflkusq6" path="res://art/clubs/card Ac.png" id="29_71lbq"]
+[ext_resource type="Texture2D" uid="uid://bnwi1mwhreign" path="res://art/clubs/card 2c.png" id="30_akqfu"]
+[ext_resource type="Texture2D" uid="uid://dq0nkw86m8ft4" path="res://art/clubs/card 3c.png" id="31_mb34c"]
+[ext_resource type="Texture2D" uid="uid://chgluy7n4d5ml" path="res://art/clubs/card 4c.png" id="32_sgh51"]
+[ext_resource type="Texture2D" uid="uid://dwal5pfwyisnr" path="res://art/clubs/card 5c.png" id="33_hjv1c"]
+[ext_resource type="Texture2D" uid="uid://052chew1ybs" path="res://art/clubs/card 6c.png" id="34_41a2d"]
+[ext_resource type="Texture2D" uid="uid://cbn2x3wgtpsvp" path="res://art/clubs/card 7c.png" id="35_f5cck"]
+[ext_resource type="Texture2D" uid="uid://bamayuoo0wb77" path="res://art/clubs/card 8c.png" id="36_s4ogs"]
+[ext_resource type="Texture2D" uid="uid://cfnts1v0nruq3" path="res://art/clubs/card 9c.png" id="37_ew011"]
+[ext_resource type="Texture2D" uid="uid://bywfoe2vrjn4s" path="res://art/clubs/card 10c.png" id="38_tcyl8"]
+[ext_resource type="Texture2D" uid="uid://x88t6ceq4yxk" path="res://art/clubs/card Jc.png" id="39_tgcit"]
+[ext_resource type="Texture2D" uid="uid://bfamhdud3wtlc" path="res://art/clubs/card Qc.png" id="40_5053t"]
+[ext_resource type="Texture2D" uid="uid://dsknhqdsge2pv" path="res://art/clubs/card Kc.png" id="41_2wgix"]
+[ext_resource type="Texture2D" uid="uid://vxnai4nvwarf" path="res://art/diamonds/card Ad.png" id="42_71lbq"]
+[ext_resource type="Texture2D" uid="uid://xfo82snvofrm" path="res://art/diamonds/card 2d.png" id="43_akqfu"]
+[ext_resource type="Texture2D" uid="uid://35pht610ecna" path="res://art/diamonds/card 3d.png" id="44_mb34c"]
+[ext_resource type="Texture2D" uid="uid://bahnnjmcnh885" path="res://art/diamonds/card 4d.png" id="45_sgh51"]
+[ext_resource type="Texture2D" uid="uid://iinnvk484kbi" path="res://art/diamonds/card 5d.png" id="46_hjv1c"]
+[ext_resource type="Texture2D" uid="uid://cjcg4qlj2ebx6" path="res://art/diamonds/card 6d.png" id="47_41a2d"]
+[ext_resource type="Texture2D" uid="uid://ci67p8e8nmov3" path="res://art/diamonds/card 7d.png" id="48_f5cck"]
+[ext_resource type="Texture2D" uid="uid://7sgjvuf6cqah" path="res://art/diamonds/card 8d.png" id="49_s4ogs"]
+[ext_resource type="Texture2D" uid="uid://ceedn1b7lbfw" path="res://art/diamonds/card 9d.png" id="50_ew011"]
+[ext_resource type="Texture2D" uid="uid://cxhlsbt1amcau" path="res://art/diamonds/card 10d.png" id="51_tcyl8"]
+[ext_resource type="Texture2D" uid="uid://dxrm15x0twt8p" path="res://art/diamonds/card Jd.png" id="52_tgcit"]
+[ext_resource type="Texture2D" uid="uid://dwevotpfcdxmn" path="res://art/diamonds/card Qd.png" id="53_5053t"]
+[ext_resource type="Texture2D" uid="uid://ul6m743l643b" path="res://art/diamonds/card Kd.png" id="54_2wgix"]
+[ext_resource type="AudioStream" uid="uid://73j7nex6sdvb" path="res://sounds/cardUseSound.wav" id="55_akqfu"]
 
 [node name="main menu" type="Control" unique_id=1678060358]
 layout_mode = 3
@@ -47,79 +100,88 @@ text = "deck"
 
 [node name="shop button" type="Button" parent="." unique_id=766631734]
 layout_mode = 0
-offset_left = 1044.0
-offset_top = 7.0
-offset_right = 1440.0
-offset_bottom = 111.0
+offset_left = 344.0
+offset_top = 5.0
+offset_right = 740.0
+offset_bottom = 116.0
 theme_override_font_sizes/font_size = 75
-text = "deck"
+text = "shop"
 
-[node name="VScrollBar" type="VScrollBar" parent="." unique_id=897041161]
+[node name="ItemList" type="ItemList" parent="." unique_id=1217505705]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_top = 217.0
+offset_top = 260.0
+offset_right = -960.0
+offset_bottom = -410.0
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_constants/h_separation = 23
+select_mode = 2
+allow_rmb_select = true
+allow_search = false
+item_count = 52
+max_columns = 13
+item_0/icon = ExtResource("3_7b55j")
+item_1/icon = ExtResource("4_5pajh")
+item_2/icon = ExtResource("5_j7ex8")
+item_3/icon = ExtResource("6_a8gd2")
+item_4/icon = ExtResource("7_hstxw")
+item_5/icon = ExtResource("8_8egab")
+item_6/icon = ExtResource("9_gw5y6")
+item_7/icon = ExtResource("10_svtp6")
+item_8/icon = ExtResource("11_1dfpl")
+item_9/icon = ExtResource("12_qywvv")
+item_10/icon = ExtResource("13_3wgol")
+item_11/icon = ExtResource("14_1acrt")
+item_12/icon = ExtResource("15_vr8o3")
+item_13/icon = ExtResource("16_yxnar")
+item_14/icon = ExtResource("17_eku7s")
+item_15/icon = ExtResource("18_c6nra")
+item_16/icon = ExtResource("19_qw82i")
+item_17/icon = ExtResource("20_1468l")
+item_18/icon = ExtResource("21_01xyg")
+item_19/icon = ExtResource("22_764ux")
+item_20/icon = ExtResource("23_wadof")
+item_21/icon = ExtResource("24_b4jiv")
+item_22/icon = ExtResource("25_68b7m")
+item_23/icon = ExtResource("26_vanrq")
+item_24/icon = ExtResource("27_ybca7")
+item_25/icon = ExtResource("28_k5xsf")
+item_26/icon = ExtResource("29_71lbq")
+item_27/icon = ExtResource("30_akqfu")
+item_28/icon = ExtResource("31_mb34c")
+item_29/icon = ExtResource("32_sgh51")
+item_30/icon = ExtResource("33_hjv1c")
+item_31/icon = ExtResource("34_41a2d")
+item_32/icon = ExtResource("35_f5cck")
+item_33/icon = ExtResource("36_s4ogs")
+item_34/icon = ExtResource("37_ew011")
+item_35/icon = ExtResource("38_tcyl8")
+item_36/icon = ExtResource("39_tgcit")
+item_37/icon = ExtResource("40_5053t")
+item_38/icon = ExtResource("41_2wgix")
+item_39/icon = ExtResource("42_71lbq")
+item_40/icon = ExtResource("43_akqfu")
+item_41/icon = ExtResource("44_mb34c")
+item_42/icon = ExtResource("45_sgh51")
+item_43/icon = ExtResource("46_hjv1c")
+item_44/icon = ExtResource("47_41a2d")
+item_45/icon = ExtResource("48_f5cck")
+item_46/icon = ExtResource("49_s4ogs")
+item_47/icon = ExtResource("50_ew011")
+item_48/icon = ExtResource("51_tcyl8")
+item_49/icon = ExtResource("52_tgcit")
+item_50/icon = ExtResource("53_5053t")
+item_51/icon = ExtResource("54_2wgix")
 
-[node name="VBoxContainer" type="VBoxContainer" parent="VScrollBar" unique_id=1705697382]
-layout_mode = 0
-offset_right = 1920.0
-offset_bottom = 863.0
-
-[node name="HBoxContainer" type="HBoxContainer" parent="VScrollBar/VBoxContainer" unique_id=912138787]
-layout_mode = 2
-size_flags_vertical = 3
-
-[node name="HBoxContainer2" type="HBoxContainer" parent="VScrollBar/VBoxContainer" unique_id=1588060260]
-layout_mode = 2
-size_flags_vertical = 3
-
-[node name="HBoxContainer3" type="HBoxContainer" parent="VScrollBar/VBoxContainer" unique_id=1118156010]
-layout_mode = 2
-size_flags_vertical = 3
-
-[node name="HBoxContainer4" type="HBoxContainer" parent="VScrollBar/VBoxContainer" unique_id=1161407026]
-layout_mode = 2
-size_flags_vertical = 3
-
-[node name="HBoxContainer5" type="HBoxContainer" parent="VScrollBar/VBoxContainer" unique_id=1434333972]
-layout_mode = 2
-size_flags_vertical = 3
-
-[node name="HBoxContainer6" type="HBoxContainer" parent="VScrollBar/VBoxContainer" unique_id=1636161580]
-layout_mode = 2
-size_flags_vertical = 3
-
-[node name="HBoxContainer7" type="HBoxContainer" parent="VScrollBar/VBoxContainer" unique_id=1943185085]
-layout_mode = 2
-size_flags_vertical = 3
-
-[node name="HBoxContainer8" type="HBoxContainer" parent="VScrollBar/VBoxContainer" unique_id=542031312]
-layout_mode = 2
-size_flags_vertical = 3
-
-[node name="HBoxContainer9" type="HBoxContainer" parent="VScrollBar/VBoxContainer" unique_id=1242670208]
-layout_mode = 2
-size_flags_vertical = 3
-
-[node name="HBoxContainer10" type="HBoxContainer" parent="VScrollBar/VBoxContainer" unique_id=786961479]
-layout_mode = 2
-size_flags_vertical = 3
-
-[node name="HBoxContainer11" type="HBoxContainer" parent="VScrollBar/VBoxContainer" unique_id=729969985]
-layout_mode = 2
-size_flags_vertical = 3
-
-[node name="HBoxContainer12" type="HBoxContainer" parent="VScrollBar/VBoxContainer" unique_id=1357416081]
-layout_mode = 2
-size_flags_vertical = 3
-
-[node name="HBoxContainer13" type="HBoxContainer" parent="VScrollBar/VBoxContainer" unique_id=1003179841]
-layout_mode = 2
-size_flags_vertical = 3
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1566885751]
+stream = ExtResource("55_akqfu")
+volume_db = 16.0
 
 [connection signal="pressed" from="start button" to="." method="_on_button_pressed"]
 [connection signal="button_up" from="deck button" to="." method="_on_button_2_button_up"]
-[connection signal="button_up" from="shop button" to="." method="_on_button_2_button_up"]
+[connection signal="button_up" from="shop button" to="." method="_on_shop_button_button_up"]
+[connection signal="item_clicked" from="ItemList" to="." method="_on_item_list_item_clicked"]
+[connection signal="multi_selected" from="ItemList" to="." method="_on_item_list_multi_selected"]

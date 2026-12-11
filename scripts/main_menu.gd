@@ -2,19 +2,26 @@ extends Control
 
 @onready var label: Label = $Label
 @onready var start_button: Button = $"start button"
-@onready var v_scroll_bar: VScrollBar = $VScrollBar
+@onready var item_list: ItemList = $ItemList
+@onready var deck_button: Button = $"deck button"
+@onready var shop_button: Button = $"shop button"
 
-var deckBuilderOpen = false
+var deckBuilderOpen := false
+var first_selected = null
+var second_selected = null
+var selection_log := []
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	v_scroll_bar.hide()
+	item_list.hide()
+	item_list.scale = Vector2(2,2)
+	shop_button.hide()
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	label.text = "money: " + str(global.money) + "$"
-
+	
 
 func _on_button_pressed() -> void:
 	get_tree().change_scene_to_file("res://scenes/main_game.tscn")
@@ -24,4 +31,29 @@ func _on_button_pressed() -> void:
 func _on_button_2_button_up() -> void:
 	start_button.hide()
 	label.hide()
-	v_scroll_bar.show()
+	deck_button.hide()
+	
+	item_list.show()
+	shop_button.show()
+
+
+func _on_shop_button_button_up() -> void:
+	start_button.show()
+	label.show()
+	deck_button.show()
+	
+	item_list.hide()
+	shop_button.hide()
+
+func _on_item_list_multi_selected(index: int, selected: bool) -> void:
+	if selected:
+		if not selection_log.has(index):
+			selection_log.append(index)
+	else:
+		selection_log.erase(index)
+		
+func _on_item_list_item_clicked(index: int, at_position: Vector2, mouse_button_index: int) -> void:
+	print("")
+	if item_list.get_selected_items().size() > global.cardMax:
+		item_list.deselect(item_list.get_selected_items()[item_list.get_selected_items().find(selection_log[0])])
+		selection_log.remove_at(0)

@@ -56,7 +56,10 @@ text = "11"
 metadata/_edit_use_anchors_ = true
 
 [node name="card" parent="." unique_id=1425678252 instance=ExtResource("1_s3esy")]
-position = Vector2(831.0156, 545.9844)
+offset_left = 831.0156
+offset_top = 545.9844
+offset_right = 831.0156
+offset_bottom = 545.9844
 
 [node name="Button" type="Button" parent="." unique_id=128169576]
 offset_left = 1446.0156
@@ -83,5 +86,12 @@ offset_top = 219.98438
 offset_right = 813.0156
 offset_bottom = 242.98438
 text = "11"
+
+[node name="Label3" type="Label" parent="." unique_id=544825366]
+offset_left = 1500.0156
+offset_top = 145.98438
+offset_right = 1540.0156
+offset_bottom = 168.98438
+text = "desc"
 
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

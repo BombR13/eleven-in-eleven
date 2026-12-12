@@ -7,25 +7,32 @@ extends Control
 @onready var _22_card_max: Panel = $"22 card max"
 @onready var _33_card_max: Panel = $"33 card max"
 @onready var _11_card_max: Panel = $"11 card max"
+@onready var sprite_2d: Sprite2D = $Sprite2D
+@onready var image_5_: Sprite2D = $"Image(5)"
 
-var amountOfTimer := 11.0
+
 var timer := 11.0
 var failed := false
-
 var nextGoal := 11
 const cardExceptposition := ["304, 528",]
+var _fail_once = true
+var mouse_last_pos : Vector2
+var mouse_in_blue := false
 
-@export var FailButton = preload("res://scenes/homeButton.tscn")
-@export var Card = preload("res://scenes/card.tscn")
+const FailButton = preload("res://scenes/homeButton.tscn")
+const Card = preload("res://scenes/card.tscn")
 
 func spawnFailButton():
+	
 	var obj = FailButton.instantiate()
 	obj.position = Vector2i(910, 540)
 	add_child(obj)
 	
 func spawnCard(int1:, int2:, card: String):
 	var card_obj = Card.instantiate()
+	card_obj.six_d_tween.connect(sixDTween)
 	card_obj.get_node("card sprites").animation = card
+	
 	if global.cardMax == 11:
 		card_obj.custom_minimum_size = Vector2(160, 560)
 		card_obj.position = Vector2i(int1, int2)
@@ -39,16 +46,30 @@ func spawnCard(int1:, int2:, card: String):
 		card_obj.position = Vector2i(int1, int2)
 		add_child(card_obj)
 	
-	
 
 
+func _on_texture_rect_mouse_entered() -> void:
+	mouse_in_blue = true
+func _on_texture_rect_mouse_exited() -> void:
+	mouse_in_blue = false
+
+
+
+func sixDTween() :
+	var tween = create_tween()
+	var tween2 = create_tween()
+	tween.tween_property(sprite_2d, "position:x", -51, 0.5)
+	tween2.tween_property($Sprite2D/TextureRect, "position:x", -51, 0.5)
+	sprite_2d.position = Vector2i(1921, 540)
+	$Sprite2D/TextureRect.position = Vector2i(1921, 540)
 
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	
-	spawnCard(304, 528, "14c")
+	spawnCard(304, 528, "1h")
 	spawnCard(504, 528, "10c")
+	spawnCard(604, 528, "13d")
 	
 	if global.cardMax != 11:
 		get_node("11 card max").hide()
@@ -59,26 +80,41 @@ func _ready() -> void:
 	audio_stream_player.play()
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
-func _physics_process(delta: float) -> void:
+func _physics_process(_delta: float) -> void:
 	if global.points == nextGoal and failed == false:
 		audio_stream_player.play()
-		timer = amountOfTimer
+		timer = global.amountOfTimer
 		nextGoal = nextGoal*10+1
-		global.money += global.moneyPQ
+		global.moneyToAddAfter += global.moneyPQ
+	
+	if abs(mouse_last_pos - get_local_mouse_position()) >= Vector2(2,2):
+		if mouse_in_blue == true:
+			global.points = nextGoal
+	mouse_last_pos = get_local_mouse_position()
 	
 	if rich_text_label.focus_entered and failed == false:
 		timer -= 0.016666666666666
 	
+	
 	if timer <= 0:
 		failed = true
 	
-	if failed == true:
+	if failed == true and _fail_once == true:
 		spawnFailButton()
+		global.points = 0
+		global.money += global.moneyToAddAfter
+		_fail_once = false
+	
+	if global.points == 1111111111111111111:
+		global.points = 0
+		nextGoal = 11
 	
 	rich_text_label.text = "timer: " + str(round(timer))
 	label.text = "points: " + str(global.points)
 	label_2.text = "goal: " + str(nextGoal)
 	
 	
+
+
 func _on_button_pressed() -> void:
 	global.points += 1

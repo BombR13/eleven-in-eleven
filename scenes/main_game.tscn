@@ -2,8 +2,10 @@
 
 [ext_resource type="Script" uid="uid://ckxp1nfw5e2ys" path="res://scenes/main_game.gd" id="1_72e8q"]
 [ext_resource type="Texture2D" uid="uid://dng1jtqtcslfy" path="res://art/11 card max.png" id="2_ipu61"]
+[ext_resource type="Texture2D" uid="uid://bql1io7deygmj" path="res://art/image (5).png" id="2_ygxny"]
 [ext_resource type="Texture2D" uid="uid://bi1jik33x7cc6" path="res://art/22 card max.png" id="3_ipu61"]
 [ext_resource type="AudioStream" uid="uid://c1ylg31ix6ka6" path="res://sounds/GAME JAM_11Seconds.mp3" id="4_0rdsr"]
+[ext_resource type="Texture2D" uid="uid://bqyulbvgbpwil" path="res://art/6d bar.png" id="5_ipu61"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ygxny"]
 texture = ExtResource("3_ipu61")
@@ -106,4 +108,27 @@ offset_right = 1540.0156
 offset_bottom = 168.98438
 text = "desc"
 
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1567456926]
+position = Vector2(1946.0156, 539.9844)
+texture = ExtResource("5_ipu61")
+
+[node name="TextureRect" type="TextureRect" parent="Sprite2D" unique_id=205959851]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -25.0
+offset_top = -540.0
+offset_right = -25.0
+offset_bottom = -540.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("5_ipu61")
+
+[node name="Image(5)" type="Sprite2D" parent="." unique_id=1114605396]
+position = Vector2(960.0157, 539.9844)
+scale = Vector2(4.961241, 2.0930233)
+texture = ExtResource("2_ygxny")
+
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
+[connection signal="mouse_entered" from="Sprite2D/TextureRect" to="." method="_on_texture_rect_mouse_entered"]
+[connection signal="mouse_exited" from="Sprite2D/TextureRect" to="." method="_on_texture_rect_mouse_exited"]

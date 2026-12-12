@@ -54,6 +54,7 @@
 [ext_resource type="Texture2D" uid="uid://x88t6ceq4yxk" path="res://art/clubs/card Jc.png" id="42_lwijf"]
 [ext_resource type="Texture2D" uid="uid://dsknhqdsge2pv" path="res://art/clubs/card Kc.png" id="46_rwek5"]
 [ext_resource type="Texture2D" uid="uid://bfamhdud3wtlc" path="res://art/clubs/card Qc.png" id="50_6wn2k"]
+[ext_resource type="AudioStream" uid="uid://dn21lq7pi1p5m" path="res://sounds/you are my LEBRON.mp3" id="55_5i27o"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_xip4d"]
 animations = [{
@@ -497,6 +498,10 @@ offset_top = -35.0
 offset_right = 25.0
 offset_bottom = 35.0
 theme_override_styles/panel = SubResource("StyleBoxEmpty_0uw8p")
+
+[node name="AudioStreamPlayer2" type="AudioStreamPlayer" parent="." unique_id=999217977]
+stream = ExtResource("55_5i27o")
+volume_db = 12.0
 
 [connection signal="mouse_entered" from="Panel" to="." method="_on_mouse_entered"]
 [connection signal="mouse_exited" from="Panel" to="." method="_on_panel_mouse_exited"]

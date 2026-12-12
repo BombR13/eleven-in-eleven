@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dn21lq7pi1p5m"
+path="res://.godot/imported/you are my LEBRON.mp3-f253aa3f6ef75456cb1386269fd4e307.mp3str"
+
+[deps]
+
+source_file="res://sounds/you are my LEBRON.mp3"
+dest_files=["res://.godot/imported/you are my LEBRON.mp3-f253aa3f6ef75456cb1386269fd4e307.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

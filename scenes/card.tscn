@@ -91,6 +91,134 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
+"texture": ExtResource("42_lwijf")
+}],
+"loop": 1,
+"name": &"11c",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("12_l85n3")
+}],
+"loop": 1,
+"name": &"11d",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("33_65htv")
+}],
+"loop": 1,
+"name": &"11h",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("23_sve0p")
+}],
+"loop": 1,
+"name": &"11s",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("50_6wn2k")
+}],
+"loop": 1,
+"name": &"12c",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("14_jye5o")
+}],
+"loop": 1,
+"name": &"12d",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("39_lx7rd")
+}],
+"loop": 1,
+"name": &"12h",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("27_toyc6")
+}],
+"loop": 1,
+"name": &"12s",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("46_rwek5")
+}],
+"loop": 1,
+"name": &"13c",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("13_0d501")
+}],
+"loop": 1,
+"name": &"13d",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("36_qug21")
+}],
+"loop": 1,
+"name": &"13h",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("25_4yemd")
+}],
+"loop": 1,
+"name": &"13s",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("38_2subc")
+}],
+"loop": 1,
+"name": &"14c",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("11_07urr")
+}],
+"loop": 1,
+"name": &"1d",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("30_e7i1g")
+}],
+"loop": 1,
+"name": &"1h",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("21_6ymqw")
+}],
+"loop": 1,
+"name": &"1s",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
 "texture": ExtResource("6_5i27o")
 }],
 "loop": 1,
@@ -344,134 +472,6 @@ animations = [{
 "loop": 1,
 "name": &"9s",
 "speed": 5.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("38_2subc")
-}],
-"loop": 1,
-"name": &"Ac",
-"speed": 5.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("11_07urr")
-}],
-"loop": 1,
-"name": &"Ad",
-"speed": 5.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("30_e7i1g")
-}],
-"loop": 1,
-"name": &"Ah",
-"speed": 5.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("21_6ymqw")
-}],
-"loop": 1,
-"name": &"As",
-"speed": 5.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("42_lwijf")
-}],
-"loop": 1,
-"name": &"Jc",
-"speed": 5.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("12_l85n3")
-}],
-"loop": 1,
-"name": &"Jd",
-"speed": 5.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("33_65htv")
-}],
-"loop": 1,
-"name": &"Jh",
-"speed": 5.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("23_sve0p")
-}],
-"loop": 1,
-"name": &"Js",
-"speed": 5.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("46_rwek5")
-}],
-"loop": 1,
-"name": &"Kc",
-"speed": 5.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("13_0d501")
-}],
-"loop": 1,
-"name": &"Kd",
-"speed": 5.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("36_qug21")
-}],
-"loop": 1,
-"name": &"Kh",
-"speed": 5.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("25_4yemd")
-}],
-"loop": 1,
-"name": &"Ks",
-"speed": 5.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("50_6wn2k")
-}],
-"loop": 1,
-"name": &"Qc",
-"speed": 5.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("14_jye5o")
-}],
-"loop": 1,
-"name": &"Qd",
-"speed": 5.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("39_lx7rd")
-}],
-"loop": 1,
-"name": &"Qh",
-"speed": 5.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("27_toyc6")
-}],
-"loop": 1,
-"name": &"Qs",
-"speed": 5.0
 }]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_0uw8p"]
@@ -484,7 +484,7 @@ audio_stream_player = NodePath("AudioStreamPlayer")
 
 [node name="card sprites" type="AnimatedSprite2D" parent="." unique_id=549304739]
 sprite_frames = SubResource("SpriteFrames_xip4d")
-animation = &"Qc"
+animation = &"1s"
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1091032316]
 stream = ExtResource("3_ktuci")

@@ -11,7 +11,7 @@ extends Control
 var amountOfTimer := 11.0
 var timer := 11.0
 var failed := false
-var points := 0
+
 var nextGoal := 11
 const cardExceptposition := ["304, 528",]
 
@@ -23,20 +23,23 @@ func spawnFailButton():
 	obj.position = Vector2i(910, 540)
 	add_child(obj)
 	
-func spawnCard(int1:, int2:):
+func spawnCard(int1:, int2:, card: String):
 	var card_obj = Card.instantiate()
+	card_obj.get_node("card sprites").animation = card
 	if global.cardMax == 11:
+		card_obj.custom_minimum_size = Vector2(160, 560)
 		card_obj.position = Vector2i(int1, int2)
-		_11_card_max.add_child(card_obj)
+		add_child(card_obj)
 	
 	if global.cardMax == 22:
 		card_obj.position = Vector2i(int1, int2)
-		_22_card_max.add_child(card_obj)
+		add_child(card_obj)
 	
 	if global.cardMax == 33:
 		card_obj.position = Vector2i(int1, int2)
-		_33_card_max.add_child(card_obj)
-		
+		add_child(card_obj)
+	
+	
 
 
 
@@ -44,7 +47,8 @@ func spawnCard(int1:, int2:):
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	
-	spawnCard(304, 528)
+	spawnCard(304, 528, "14c")
+	spawnCard(504, 528, "10c")
 	
 	if global.cardMax != 11:
 		get_node("11 card max").hide()
@@ -56,7 +60,7 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _physics_process(delta: float) -> void:
-	if points == nextGoal and failed == false:
+	if global.points == nextGoal and failed == false:
 		audio_stream_player.play()
 		timer = amountOfTimer
 		nextGoal = nextGoal*10+1
@@ -72,9 +76,9 @@ func _physics_process(delta: float) -> void:
 		spawnFailButton()
 	
 	rich_text_label.text = "timer: " + str(round(timer))
-	label.text = "points: " + str(points)
+	label.text = "points: " + str(global.points)
 	label_2.text = "goal: " + str(nextGoal)
 	
 	
 func _on_button_pressed() -> void:
-	points += 1
+	global.points += 1

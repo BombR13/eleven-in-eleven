@@ -6,3 +6,4 @@ var firstCards := []
 var money := 0.0
 var cardMax := 11
 var moneyPQ := 1
+var points : int = 0

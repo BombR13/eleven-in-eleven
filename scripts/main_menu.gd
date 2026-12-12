@@ -5,6 +5,7 @@ extends Control
 @onready var item_list: ItemList = $ItemList
 @onready var deck_button: Button = $"deck button"
 @onready var shop_button: Button = $"shop button"
+@onready var audio_stream_player: AudioStreamPlayer = $AudioStreamPlayer
 
 var deckBuilderOpen := false
 var first_selected = null
@@ -53,6 +54,7 @@ func _on_item_list_multi_selected(index: int, selected: bool) -> void:
 		selection_log.erase(index)
 		
 func _on_item_list_item_clicked(index: int, at_position: Vector2, mouse_button_index: int) -> void:
+	audio_stream_player.play()
 	print("")
 	if item_list.get_selected_items().size() > global.cardMax:
 		item_list.deselect(item_list.get_selected_items()[item_list.get_selected_items().find(selection_log[0])])

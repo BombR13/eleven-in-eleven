@@ -1,12 +1,9 @@
-extends Node2D
+extends Control
 
-@onready var card_sprites: AnimatedSprite2D = $"card sprites"
 @onready var rich_text_label: RichTextLabel = $RichTextLabel
 @onready var audio_stream_player: AudioStreamPlayer = $AudioStreamPlayer
 @onready var label: Label = $Label
 @onready var label_2: Label = $Label2
-
-@export var FailButton = preload("res://scenes/homeButton.tscn")
 
 var amountOfTimer := 11.0
 var timer := 11.0
@@ -14,18 +11,26 @@ var failed := false
 var points := 0
 var nextGoal := 11
 
+@export var FailButton = preload("res://scenes/homeButton.tscn")
+@export var Card = preload("res://scenes/card.tscn")
+
 func spawnFailButton():
 	var obj = FailButton.instantiate()
 	obj.position = Vector2i(910, 540)
 	add_child(obj)
 
+func spawnCard():
+	var obj = Card.instantiate()
+	obj.position = Vector2i(910, 540)
+	add_child(obj)
+
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	if global.cardMax != "11":
+	if global.cardMax != 11:
 		get_node("11 card max").hide()
-	if global.cardMax != "22":
+	if global.cardMax != 22:
 		get_node("22 card max").hide()
-	if global.cardMax != "33":
+	if global.cardMax != 33:
 		get_node("33 card max").hide()
 	audio_stream_player.play()
 

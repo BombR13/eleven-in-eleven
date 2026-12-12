@@ -4,12 +4,16 @@ extends Control
 @onready var audio_stream_player: AudioStreamPlayer = $AudioStreamPlayer
 @onready var label: Label = $Label
 @onready var label_2: Label = $Label2
+@onready var _22_card_max: Panel = $"22 card max"
+@onready var _33_card_max: Panel = $"33 card max"
+@onready var _11_card_max: Panel = $"11 card max"
 
 var amountOfTimer := 11.0
 var timer := 11.0
 var failed := false
 var points := 0
 var nextGoal := 11
+const cardExceptposition := ["304, 528",]
 
 @export var FailButton = preload("res://scenes/homeButton.tscn")
 @export var Card = preload("res://scenes/card.tscn")
@@ -18,14 +22,30 @@ func spawnFailButton():
 	var obj = FailButton.instantiate()
 	obj.position = Vector2i(910, 540)
 	add_child(obj)
+	
+func spawnCard(int1:, int2:):
+	var card_obj = Card.instantiate()
+	if global.cardMax == 11:
+		card_obj.position = Vector2i(int1, int2)
+		_11_card_max.add_child(card_obj)
+	
+	if global.cardMax == 22:
+		card_obj.position = Vector2i(int1, int2)
+		_22_card_max.add_child(card_obj)
+	
+	if global.cardMax == 33:
+		card_obj.position = Vector2i(int1, int2)
+		_33_card_max.add_child(card_obj)
+		
 
-func spawnCard():
-	var obj = Card.instantiate()
-	obj.position = Vector2i(910, 540)
-	add_child(obj)
+
+
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
+	
+	spawnCard(304, 528)
+	
 	if global.cardMax != 11:
 		get_node("11 card max").hide()
 	if global.cardMax != 22:
@@ -54,7 +74,7 @@ func _physics_process(delta: float) -> void:
 	rich_text_label.text = "timer: " + str(round(timer))
 	label.text = "points: " + str(points)
 	label_2.text = "goal: " + str(nextGoal)
-
-
+	
+	
 func _on_button_pressed() -> void:
 	points += 1

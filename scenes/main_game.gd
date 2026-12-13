@@ -8,7 +8,8 @@ extends Control
 @onready var _33_card_max: Panel = $"33 card max"
 @onready var _11_card_max: Panel = $"11 card max"
 @onready var sprite_2d: Sprite2D = $Sprite2D
-@onready var image_5_: Sprite2D = $"Image(5)"
+@onready var video_stream_player: VideoStreamPlayer = $VideoStreamPlayer
+
 
 
 var timer := 11.0
@@ -18,6 +19,8 @@ const cardExceptposition := ["304, 528",]
 var _fail_once = true
 var mouse_last_pos : Vector2
 var mouse_in_blue := false
+var dont_for_lebron = false
+var last_frame_playing = false
 
 const FailButton = preload("res://scenes/homeButton.tscn")
 const Card = preload("res://scenes/card.tscn")
@@ -31,6 +34,7 @@ func spawnFailButton():
 func spawnCard(int1:, int2:, card: String):
 	var card_obj = Card.instantiate()
 	card_obj.six_d_tween.connect(sixDTween)
+	card_obj.lebron.connect(Lebron)
 	card_obj.get_node("card sprites").animation = card
 	
 	if global.cardMax == 11:
@@ -53,7 +57,13 @@ func _on_texture_rect_mouse_entered() -> void:
 func _on_texture_rect_mouse_exited() -> void:
 	mouse_in_blue = false
 
-
+func Lebron() :
+	dont_for_lebron = true
+	get_tree().call_group("disapear for lebron", "hide")
+	$Panel2.show()
+	video_stream_player.show()
+	video_stream_player.play()
+	audio_stream_player.stop()
 
 func sixDTween() :
 	var tween = create_tween()
@@ -67,9 +77,12 @@ func sixDTween() :
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	
+	
 	spawnCard(304, 528, "1h")
 	spawnCard(504, 528, "10c")
 	spawnCard(604, 528, "13d")
+	
+	video_stream_player.hide()
 	
 	if global.cardMax != 11:
 		get_node("11 card max").hide()
@@ -81,6 +94,11 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _physics_process(_delta: float) -> void:
+	
+	if video_stream_player.finished and last_frame_playing == true :
+		$Panel2.hide()
+		$Panel.show()
+	
 	if global.points == nextGoal and failed == false:
 		audio_stream_player.play()
 		timer = global.amountOfTimer
@@ -96,7 +114,7 @@ func _physics_process(_delta: float) -> void:
 		timer -= 0.016666666666666
 	
 	
-	if timer <= 0:
+	if timer <= 0 and dont_for_lebron == false:
 		failed = true
 	
 	if failed == true and _fail_once == true:
@@ -113,7 +131,8 @@ func _physics_process(_delta: float) -> void:
 	label.text = "points: " + str(global.points)
 	label_2.text = "goal: " + str(nextGoal)
 	
-	
+	if video_stream_player.is_playing():
+		last_frame_playing = true
 
 
 func _on_button_pressed() -> void:

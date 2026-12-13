@@ -8,7 +8,7 @@ extends Control
 var mouse_inside = false
 
 signal six_d_tween
-
+signal lebron
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -55,7 +55,8 @@ func _input(event: InputEvent) -> void:
 					global.points = int("".join(digits))
 				if card_sprites.animation.contains("13"):
 					audio_stream_player_2.play()
-					pass
+					lebron.emit()
+					hide()
 			else:
 				if card_sprites.animation.contains("1"):
 					global.points = snappedi(global.points, 11)

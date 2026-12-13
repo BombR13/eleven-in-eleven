@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://dc5xy1pwgbnpr"]
+
+[ext_resource type="Script" uid="uid://coqm0o3ouy2e5" path="res://scripts/selling_card.gd" id="1_vqs42"]
+[ext_resource type="Texture2D" uid="uid://dpgr6ggmlloae" path="res://art/hearts/card 2h.png" id="2_3cxbr"]
+[ext_resource type="FontFile" uid="uid://dcfhxljtypg2o" path="res://PixeloidSans.ttf" id="3_ibpqu"]
+
+[node name="SellingCard" type="Control" unique_id=1115601830 node_paths=PackedStringArray("card_frame")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_vqs42")
+card_frame = NodePath("TextureRect")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1146028639]
+layout_mode = 0
+offset_right = 250.0
+offset_bottom = 351.0
+texture = ExtResource("2_3cxbr")
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="TextureRect" unique_id=652937788]
+layout_mode = 0
+offset_left = 85.0
+offset_top = 356.0
+offset_right = 153.0
+offset_bottom = 419.0
+theme_override_fonts/font = ExtResource("3_ibpqu")
+theme_override_font_sizes/font_size = 51
+text = "1$"

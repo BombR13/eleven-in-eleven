@@ -7,22 +7,34 @@ extends Control
 @onready var shop_button: Button = $"shop button"
 @onready var audio_stream_player: AudioStreamPlayer = $AudioStreamPlayer
 
+@export var sell_card: PackedScene
+@export var card_container: VBoxContainer
+
+
 var deckBuilderOpen := false
 var first_selected = null
 var second_selected = null
 var selection_log := []
 
+
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
+	for i in range(4):
+		var sell_card_instance = sell_card.instantiate()
+		sell_card_instance.card_bought.connect(on_card_bought)
+		card_container.add_child(sell_card_instance)
+	
 	item_list.hide()
 	item_list.scale = Vector2(2,2)
 	shop_button.hide()
 
+func on_card_bought() :
+	$BuySound.play()
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	label.text = "money: " + str(global.money) + "$"
-	
+	global.firstCards = item_list.get_selected_items()
 
 func _on_button_pressed() -> void:
 	get_tree().change_scene_to_file("res://scenes/main_game.tscn")
@@ -55,7 +67,6 @@ func _on_item_list_multi_selected(index: int, selected: bool) -> void:
 		
 func _on_item_list_item_clicked(index: int, at_position: Vector2, mouse_button_index: int) -> void:
 	audio_stream_player.play()
-	print("")
 	if item_list.get_selected_items().size() > global.cardMax:
 		item_list.deselect(item_list.get_selected_items()[item_list.get_selected_items().find(selection_log[0])])
 		selection_log.remove_at(0)

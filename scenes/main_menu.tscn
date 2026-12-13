@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://cy07qdsv3113l" path="res://scripts/main_menu.gd" id="1_ekxnf"]
 [ext_resource type="FontFile" uid="uid://dcfhxljtypg2o" path="res://PixeloidSans.ttf" id="1_l6cm7"]
+[ext_resource type="PackedScene" uid="uid://dc5xy1pwgbnpr" path="res://scenes/selling_card.tscn" id="2_mb34c"]
 [ext_resource type="Texture2D" uid="uid://dexebe6p4mk3i" path="res://art/hearts/card Ah.png" id="3_7b55j"]
 [ext_resource type="Texture2D" uid="uid://dpgr6ggmlloae" path="res://art/hearts/card 2h.png" id="4_5pajh"]
 [ext_resource type="Texture2D" uid="uid://blwwuno7njoas" path="res://art/hearts/card 3h.png" id="5_j7ex8"]
@@ -55,8 +56,9 @@
 [ext_resource type="Texture2D" uid="uid://dwevotpfcdxmn" path="res://art/diamonds/card Qd.png" id="53_5053t"]
 [ext_resource type="Texture2D" uid="uid://ul6m743l643b" path="res://art/diamonds/card Kd.png" id="54_2wgix"]
 [ext_resource type="AudioStream" uid="uid://73j7nex6sdvb" path="res://sounds/cardUseSound.wav" id="55_akqfu"]
+[ext_resource type="AudioStream" uid="uid://d2t0j31fowm5l" path="res://sounds/buy sound.mp3" id="57_sgh51"]
 
-[node name="main menu" type="Control" unique_id=1678060358]
+[node name="main menu" type="Control" unique_id=1678060358 node_paths=PackedStringArray("card_container")]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -64,6 +66,8 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_ekxnf")
+sell_card = ExtResource("2_mb34c")
+card_container = NodePath("ScrollContainer/VBoxContainer")
 
 [node name="start button" type="Button" parent="." unique_id=158105237]
 layout_mode = 1
@@ -180,6 +184,18 @@ item_51/icon = ExtResource("54_2wgix")
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1566885751]
 stream = ExtResource("55_akqfu")
 volume_db = 16.0
+
+[node name="ScrollContainer" type="ScrollContainer" parent="." unique_id=246309767]
+layout_mode = 0
+offset_right = 390.0
+offset_bottom = 1080.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ScrollContainer" unique_id=39440181]
+layout_mode = 2
+theme_override_constants/separation = 450
+
+[node name="BuySound" type="AudioStreamPlayer" parent="." unique_id=1117083736]
+stream = ExtResource("57_sgh51")
 
 [connection signal="pressed" from="start button" to="." method="_on_button_pressed"]
 [connection signal="button_up" from="deck button" to="." method="_on_button_2_button_up"]

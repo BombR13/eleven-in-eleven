@@ -19,7 +19,7 @@ var selection_log := []
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	for i in range(4):
+	for i in range(5):
 		var sell_card_instance = sell_card.instantiate()
 		sell_card_instance.card_bought.connect(on_card_bought)
 		card_container.add_child(sell_card_instance)
@@ -45,6 +45,7 @@ func _on_button_2_button_up() -> void:
 	start_button.hide()
 	label.hide()
 	deck_button.hide()
+	$ScrollContainer.hide()
 	
 	item_list.show()
 	shop_button.show()
@@ -54,6 +55,7 @@ func _on_shop_button_button_up() -> void:
 	start_button.show()
 	label.show()
 	deck_button.show()
+	$ScrollContainer.show()
 	
 	item_list.hide()
 	shop_button.hide()

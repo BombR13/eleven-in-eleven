@@ -9,6 +9,8 @@ layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_right = -1670.0
+offset_bottom = -730.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_vqs42")
@@ -17,16 +19,16 @@ card_frame = NodePath("TextureRect")
 [node name="TextureRect" type="TextureRect" parent="." unique_id=1146028639]
 layout_mode = 0
 offset_right = 250.0
-offset_bottom = 351.0
+offset_bottom = 350.0
 texture = ExtResource("2_3cxbr")
 stretch_mode = 5
 
 [node name="Label" type="Label" parent="TextureRect" unique_id=652937788]
 layout_mode = 0
 offset_left = 85.0
-offset_top = 356.0
+offset_top = 348.0
 offset_right = 153.0
-offset_bottom = 419.0
+offset_bottom = 411.0
 theme_override_fonts/font = ExtResource("3_ibpqu")
 theme_override_font_sizes/font_size = 51
 text = "1$"

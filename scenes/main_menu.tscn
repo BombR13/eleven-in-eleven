@@ -58,6 +58,23 @@
 [ext_resource type="AudioStream" uid="uid://73j7nex6sdvb" path="res://sounds/cardUseSound.wav" id="55_akqfu"]
 [ext_resource type="AudioStream" uid="uid://d2t0j31fowm5l" path="res://sounds/buy sound.mp3" id="57_sgh51"]
 
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_s4ogs"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ew011"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_tcyl8"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_tgcit"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_5053t"]
+
+[sub_resource type="Theme" id="Theme_f5cck"]
+VScrollBar/styles/grabber = SubResource("StyleBoxEmpty_s4ogs")
+VScrollBar/styles/grabber_highlight = SubResource("StyleBoxEmpty_ew011")
+VScrollBar/styles/grabber_pressed = SubResource("StyleBoxEmpty_tcyl8")
+VScrollBar/styles/scroll = SubResource("StyleBoxEmpty_tgcit")
+VScrollBar/styles/scroll_focus = SubResource("StyleBoxEmpty_5053t")
+
 [node name="main menu" type="Control" unique_id=1678060358 node_paths=PackedStringArray("card_container")]
 layout_mode = 3
 anchors_preset = 15
@@ -190,6 +207,7 @@ volume_db = 16.0
 layout_mode = 0
 offset_right = 390.0
 offset_bottom = 1080.0
+theme = SubResource("Theme_f5cck")
 
 [node name="VBoxContainer" type="VBoxContainer" parent="ScrollContainer" unique_id=39440181]
 layout_mode = 2

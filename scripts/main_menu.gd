@@ -33,7 +33,7 @@ func on_card_bought() :
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	label.text = "money: " + str(global.money) + "$"
+	label.text = str(global.money) + "$"
 	global.firstCards = item_list.get_selected_items()
 
 func _on_button_pressed() -> void:

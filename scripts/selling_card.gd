@@ -35,7 +35,7 @@ func _process(_delta):
 #Detects if mouse is over card sprite
 func is_mouse_over_card() -> bool:
 	var mouse_pos: Vector2 = get_global_mouse_position()
-	var sprite_rect = Rect2(card_frame.global_position, card_frame.texture.get_size())
+	var sprite_rect = Rect2(card_frame.global_position, 5*card_frame.texture.get_size())
 	return sprite_rect.has_point(mouse_pos)
 
 func _input(event) -> void:

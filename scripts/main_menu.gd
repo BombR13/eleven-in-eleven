@@ -24,6 +24,7 @@ func _ready() -> void:
 		sell_card_instance.card_bought.connect(on_card_bought)
 		card_container.add_child(sell_card_instance)
 	
+	
 	item_list.hide()
 	item_list.scale = Vector2(2,2)
 	shop_button.hide()
@@ -34,9 +35,25 @@ func on_card_bought() :
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	label.text = str(global.money) + "$"
-	global.firstCards = item_list.get_selected_items()
 
 func _on_button_pressed() -> void:
+	var make_loop := []
+	for i in item_list.get_selected_items():
+		if i < 14:
+			make_loop.append("h")
+		if i > 13:
+			make_loop.append("s")
+		if i > 26:
+			make_loop.append("c")
+		if i > 39:
+			make_loop.append("d")
+		make_loop.insert(0, str((i%12)+1))
+		if make_loop.has("1") and make_loop.has("c"):
+			make_loop.remove_at(0)
+			make_loop.insert(0, 14)
+		global.firstCards.append("".join(make_loop))
+		make_loop.clear()
+	
 	get_tree().change_scene_to_file("res://scenes/main_game.tscn")
 	
 
@@ -59,6 +76,9 @@ func _on_shop_button_button_up() -> void:
 	
 	item_list.hide()
 	shop_button.hide()
+	
+	
+	
 
 func _on_item_list_multi_selected(index: int, selected: bool) -> void:
 	if selected:

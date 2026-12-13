@@ -487,17 +487,20 @@ audio_stream_player = NodePath("AudioStreamPlayer")
 sprite_frames = SubResource("SpriteFrames_xip4d")
 animation = &"1s"
 
+[node name="Panel" type="Panel" parent="." unique_id=84101321]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxEmpty_0uw8p")
+
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1091032316]
 stream = ExtResource("3_ktuci")
 volume_db = 16.0
-
-[node name="Panel" type="Panel" parent="." unique_id=84101321]
-layout_mode = 0
-offset_left = -25.0
-offset_top = -35.0
-offset_right = 25.0
-offset_bottom = 35.0
-theme_override_styles/panel = SubResource("StyleBoxEmpty_0uw8p")
 
 [node name="AudioStreamPlayer2" type="AudioStreamPlayer" parent="." unique_id=999217977]
 stream = ExtResource("55_5i27o")

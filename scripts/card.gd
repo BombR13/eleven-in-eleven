@@ -2,6 +2,7 @@ extends Control
 
 @onready var card_sprites: AnimatedSprite2D = $"card sprites"
 @onready var audio_stream_player_2: AudioStreamPlayer = $AudioStreamPlayer2
+@onready var panel: Panel = $Panel
 
 @export var audio_stream_player: AudioStreamPlayer
 
@@ -10,9 +11,17 @@ var mouse_inside = false
 signal six_d_tween
 signal lebron
 
+func resize_panel(new_size: Vector2) -> void:
+	panel.position = panel.position-new_size/2
+	panel.custom_minimum_size = new_size
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	pass
+	if global.cardMax == 11:
+		card_sprites.scale = Vector2(3.2,3.2)
+		custom_minimum_size = Vector2(160, 224)
+		resize_panel(Vector2(160, 224))
+
+
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.

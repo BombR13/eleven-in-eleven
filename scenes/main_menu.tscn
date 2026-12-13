@@ -108,6 +108,7 @@ offset_left = 496.0
 offset_top = 22.0
 offset_right = 609.0
 offset_bottom = 73.0
+theme_override_fonts/font = ExtResource("1_l6cm7")
 theme_override_font_sizes/font_size = 133
 text = "money"
 
@@ -117,6 +118,7 @@ offset_left = 1044.0
 offset_top = 7.0
 offset_right = 1440.0
 offset_bottom = 111.0
+theme_override_fonts/font = ExtResource("1_l6cm7")
 theme_override_font_sizes/font_size = 75
 text = "deck"
 
@@ -126,6 +128,7 @@ offset_left = 344.0
 offset_top = 5.0
 offset_right = 740.0
 offset_bottom = 116.0
+theme_override_fonts/font = ExtResource("1_l6cm7")
 theme_override_font_sizes/font_size = 75
 text = "shop"
 
@@ -205,13 +208,13 @@ volume_db = 16.0
 
 [node name="ScrollContainer" type="ScrollContainer" parent="." unique_id=246309767]
 layout_mode = 0
-offset_right = 390.0
+offset_right = 758.0
 offset_bottom = 1080.0
 theme = SubResource("Theme_f5cck")
 
 [node name="VBoxContainer" type="VBoxContainer" parent="ScrollContainer" unique_id=39440181]
 layout_mode = 2
-theme_override_constants/separation = 450
+theme_override_constants/separation = 500
 
 [node name="BuySound" type="AudioStreamPlayer" parent="." unique_id=1117083736]
 stream = ExtResource("57_sgh51")

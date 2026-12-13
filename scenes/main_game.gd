@@ -19,8 +19,9 @@ const cardExceptposition := ["304, 528",]
 var _fail_once = true
 var mouse_last_pos : Vector2
 var mouse_in_blue := false
-var dont_for_lebron = false
-var last_frame_playing = false
+var dont_for_lebron := false
+var last_frame_playing := false
+var cards_on_screen := []
 
 const FailButton = preload("res://scenes/homeButton.tscn")
 const Card = preload("res://scenes/card.tscn")
@@ -36,20 +37,11 @@ func spawnCard(int1:, int2:, card: String):
 	card_obj.six_d_tween.connect(sixDTween)
 	card_obj.lebron.connect(Lebron)
 	card_obj.get_node("card sprites").animation = card
+	cards_on_screen.append(card)
 	
-	if global.cardMax == 11:
-		card_obj.custom_minimum_size = Vector2(160, 560)
-		card_obj.position = Vector2i(int1, int2)
-		add_child(card_obj)
-	
-	if global.cardMax == 22:
-		card_obj.position = Vector2i(int1, int2)
-		add_child(card_obj)
-	
-	if global.cardMax == 33:
-		card_obj.position = Vector2i(int1, int2)
-		add_child(card_obj)
-	
+	card_obj.position = Vector2i(int1, int2)
+	add_child(card_obj)
+
 
 
 func _on_texture_rect_mouse_entered() -> void:
@@ -77,10 +69,27 @@ func sixDTween() :
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	
+	print(global.firstCards)
 	
-	spawnCard(304, 528, "1h")
-	spawnCard(504, 528, "10c")
-	spawnCard(604, 528, "13d")
+	if global.cardMax == 11:
+		if global.firstCards.is_empty():
+			var fake_owned_cards = global.ownedCards.duplicate()
+			fake_owned_cards.shuffle()
+			for i in min(11, global.ownedCards.size()):
+				global.firstCards.append(fake_owned_cards[i])
+		if global.firstCards.size() <=5:
+			var increase_x = 384
+			print(global.firstCards)
+			for i in global.firstCards.size():
+				spawnCard(increase_x, 640, str(global.firstCards[i]))
+				increase_x += 288
+		if 11 >= global.firstCards.size() and global.firstCards.size() >= 6:
+			var increase_x = 384
+			for i in 4:
+				spawnCard(increase_x, 640, str(global.firstCards[i]))
+				increase_x += 288
+			
+			
 	
 	video_stream_player.hide()
 	

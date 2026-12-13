@@ -76,15 +76,6 @@ theme_override_fonts/normal_font = ExtResource("4_wi4c7")
 text = "11"
 metadata/_edit_use_anchors_ = true
 
-[node name="Button" type="Button" parent="." unique_id=128169576 groups=["disapear for lebron"]]
-layout_mode = 0
-offset_left = 1446.0156
-offset_top = 500.98438
-offset_right = 1642.0156
-offset_bottom = 592.9844
-text = "sound"
-metadata/_edit_use_anchors_ = true
-
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=566846915]
 stream = ExtResource("4_0rdsr")
 volume_db = 5.0
@@ -172,6 +163,5 @@ offset_right = 1920.0156
 offset_bottom = 1079.9844
 theme_override_styles/panel = SubResource("StyleBoxFlat_uviv1")
 
-[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
 [connection signal="mouse_entered" from="Sprite2D/TextureRect" to="." method="_on_texture_rect_mouse_entered"]
 [connection signal="mouse_exited" from="Sprite2D/TextureRect" to="." method="_on_texture_rect_mouse_exited"]

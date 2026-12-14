@@ -36,6 +36,8 @@ func _on_mouse_entered() -> void:
 
 func _input(event: InputEvent) -> void:
 	if event.is_action_pressed("left_mouse") and mouse_inside == true:
+		
+		
 		emit_signal("card_noise")
 		if global.cards_on_screen.has(position):
 			global.cards_on_screen.erase(card_sprites.animation)
@@ -90,4 +92,7 @@ func _input(event: InputEvent) -> void:
 					var fake_points : float = global.points
 					fake_points = float(pow(round(sqrt(fake_points)),2))
 					global.points = int(fake_points)
+		self.queue_free()
+	elif event.is_action_pressed("right_mouse") and mouse_inside == true:
+		emit_signal("card_noise")
 		self.queue_free()

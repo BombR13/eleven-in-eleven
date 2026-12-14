@@ -18,6 +18,9 @@ var selection_log := []
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
+	
+	$AudioStreamPlayer2.play()
+	
 	for i in range(5):
 		var sell_card_instance = sell_card.instantiate()
 		sell_card_instance.card_bought.connect(on_card_bought)

@@ -104,7 +104,7 @@ func _ready() -> void:
 				increase_x += 288
 			increase_x = 240
 			for i in 6:
-				spawnCard(increase_x, 912, str(global.firstCards[i+5]))
+				spawnCard(increase_x, 912, str(global.firstCards[i+6]))
 				increase_x += 288
 	
 	video_stream_player.hide()
@@ -166,6 +166,7 @@ func _physics_process(_delta: float) -> void:
 		spawnFailButton()
 		global.points = 0
 		global.money += global.moneyToAddAfter
+		global.moneyToAddAfter = 0
 		_fail_once = false
 	
 	if global.points == 1111111111111111111:
@@ -178,7 +179,3 @@ func _physics_process(_delta: float) -> void:
 	
 	if video_stream_player.is_playing():
 		last_frame_playing = true
-
-
-func _on_button_pressed() -> void:
-	global.points += 1

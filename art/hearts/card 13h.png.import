@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dsknhqdsge2pv"
-path="res://.godot/imported/card Kc.png-b5e9480c5b4af7edcaa736b73c4eebfc.ctex"
+uid="uid://3br1n5efucs3"
+path="res://.godot/imported/card 13h.png-6b7f3c95fbd8ad884ebba2953a9da2be.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/clubs/card Kc.png"
-dest_files=["res://.godot/imported/card Kc.png-b5e9480c5b4af7edcaa736b73c4eebfc.ctex"]
+source_file="res://art/hearts/card 13h.png"
+dest_files=["res://.godot/imported/card 13h.png-6b7f3c95fbd8ad884ebba2953a9da2be.ctex"]
 
 [params]
 

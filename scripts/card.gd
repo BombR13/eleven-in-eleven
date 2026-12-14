@@ -1,15 +1,14 @@
 extends Control
 
 @onready var card_sprites: AnimatedSprite2D = $"card sprites"
-@onready var audio_stream_player_2: AudioStreamPlayer = $AudioStreamPlayer2
 @onready var panel: Panel = $Panel
 
-@export var audio_stream_player: AudioStreamPlayer
 
 var mouse_inside = false
 
 signal six_d_tween
 signal lebron
+signal card_noise
 
 func resize_panel(new_size: Vector2) -> void:
 	panel.position = panel.position-new_size/2
@@ -37,7 +36,9 @@ func _on_mouse_entered() -> void:
 
 func _input(event: InputEvent) -> void:
 	if event.is_action_pressed("left_mouse") and mouse_inside == true:
-		audio_stream_player.play()
+		emit_signal("card_noise")
+		if global.cards_on_screen.has(position):
+			global.cards_on_screen.erase(card_sprites.animation)
 		
 		if card_sprites.animation.contains("c"):
 			global.points = global.points*int(card_sprites.animation.replace("c", ""))
@@ -63,7 +64,6 @@ func _input(event: InputEvent) -> void:
 					digits.sort()
 					global.points = int("".join(digits))
 				if card_sprites.animation.contains("13"):
-					audio_stream_player_2.play()
 					lebron.emit()
 					hide()
 			else:
@@ -90,3 +90,4 @@ func _input(event: InputEvent) -> void:
 					var fake_points : float = global.points
 					fake_points = float(pow(round(sqrt(fake_points)),2))
 					global.points = int(fake_points)
+		self.queue_free()

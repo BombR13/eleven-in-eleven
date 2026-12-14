@@ -4,8 +4,11 @@ extends Control
 @onready var audio_stream_player: AudioStreamPlayer = $AudioStreamPlayer
 @onready var label: Label = $Label
 @onready var label_2: Label = $Label2
+@warning_ignore("unused_private_class_variable")
 @onready var _22_card_max: Panel = $"22 card max"
+@warning_ignore("unused_private_class_variable")
 @onready var _33_card_max: Panel = $"33 card max"
+@warning_ignore("unused_private_class_variable")
 @onready var _11_card_max: Panel = $"11 card max"
 @onready var sprite_2d: Sprite2D = $Sprite2D
 @onready var video_stream_player: VideoStreamPlayer = $VideoStreamPlayer
@@ -21,7 +24,7 @@ var mouse_last_pos : Vector2
 var mouse_in_blue := false
 var dont_for_lebron := false
 var last_frame_playing := false
-var cards_on_screen := []
+var num_cards_on_screen : int 
 
 const FailButton = preload("res://scenes/homeButton.tscn")
 const Card = preload("res://scenes/card.tscn")
@@ -36,8 +39,12 @@ func spawnCard(int1:, int2:, card: String):
 	var card_obj = Card.instantiate()
 	card_obj.six_d_tween.connect(sixDTween)
 	card_obj.lebron.connect(Lebron)
+	card_obj.card_noise.connect(make_card_noise)
 	card_obj.get_node("card sprites").animation = card
-	cards_on_screen.append(card)
+	global.cards_on_screen.set(card, Vector2(int1, int2))
+	if num_cards_on_screen == null:
+		num_cards_on_screen = 0
+	num_cards_on_screen += 1
 	
 	card_obj.position = Vector2i(int1, int2)
 	add_child(card_obj)
@@ -48,6 +55,10 @@ func _on_texture_rect_mouse_entered() -> void:
 	mouse_in_blue = true
 func _on_texture_rect_mouse_exited() -> void:
 	mouse_in_blue = false
+
+func make_card_noise():
+	$AudioStreamPlayer2.play()
+	num_cards_on_screen -= 1
 
 func Lebron() :
 	dont_for_lebron = true
@@ -72,24 +83,29 @@ func _ready() -> void:
 	print(global.firstCards)
 	
 	if global.cardMax == 11:
+		$AudioStreamPlayer3.play()
 		if global.firstCards.is_empty():
-			var fake_owned_cards = global.ownedCards.duplicate()
-			fake_owned_cards.shuffle()
-			for i in min(11, global.ownedCards.size()):
-				global.firstCards.append(fake_owned_cards[i])
+			if global.ownedCards.size() <=11:
+				global.firstCards = global.ownedCards
+			else:
+				var fake_owned_cards = global.ownedCards.duplicate()
+				fake_owned_cards.shuffle()
+				for i in min(11, global.ownedCards.size()):
+					global.firstCards.append(fake_owned_cards[i])
 		if global.firstCards.size() <=5:
 			var increase_x = 384
-			print(global.firstCards)
 			for i in global.firstCards.size():
 				spawnCard(increase_x, 640, str(global.firstCards[i]))
 				increase_x += 288
 		if 11 >= global.firstCards.size() and global.firstCards.size() >= 6:
 			var increase_x = 384
-			for i in 4:
+			for i in 5:
 				spawnCard(increase_x, 640, str(global.firstCards[i]))
 				increase_x += 288
-			
-			
+			increase_x = 240
+			for i in 6:
+				spawnCard(increase_x, 912, str(global.firstCards[i+5]))
+				increase_x += 288
 	
 	video_stream_player.hide()
 	
@@ -103,6 +119,26 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _physics_process(_delta: float) -> void:
+	
+	if num_cards_on_screen == 0:
+		$AudioStreamPlayer3.play()
+		if global.cardMax == 11:
+			var fake_owned_cards = global.ownedCards.duplicate()
+			fake_owned_cards.shuffle()
+			if fake_owned_cards.size() <=5:
+				var increase_x = 384
+				for i in fake_owned_cards.size():
+					spawnCard(increase_x, 640, str(fake_owned_cards[i]))
+					increase_x += 288
+			if fake_owned_cards.size() and global.ownedCards.size() >= 6:
+				var increase_x = 384
+				for i in 5:
+					spawnCard(increase_x, 640, str(fake_owned_cards[i]))
+					increase_x += 288
+				increase_x = 240
+				for i in 6:
+					spawnCard(increase_x, 912, str(fake_owned_cards[i+5]))
+					increase_x += 288
 	
 	if video_stream_player.finished and last_frame_playing == true :
 		$Panel2.hide()

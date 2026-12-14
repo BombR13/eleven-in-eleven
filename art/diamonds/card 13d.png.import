@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dxrm15x0twt8p"
-path="res://.godot/imported/card Jd.png-94c0fd419f47e75155ae6271d651ce0b.ctex"
+uid="uid://ul6m743l643b"
+path="res://.godot/imported/card 13d.png-e9e91da0887dcb0b08c884758b3f3f4e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/diamonds/card Jd.png"
-dest_files=["res://.godot/imported/card Jd.png-94c0fd419f47e75155ae6271d651ce0b.ctex"]
+source_file="res://art/diamonds/card 13d.png"
+dest_files=["res://.godot/imported/card 13d.png-e9e91da0887dcb0b08c884758b3f3f4e.ctex"]
 
 [params]
 

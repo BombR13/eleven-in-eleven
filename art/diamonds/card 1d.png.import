@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dab4m6qmgglw3"
-path="res://.godot/imported/card Qh.png-b53ff0a1dea0b0cc2fc42aa38565b5c2.ctex"
+uid="uid://vxnai4nvwarf"
+path="res://.godot/imported/card 1d.png-abd3e7f2b3dc622e96b64503e63ad4a5.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/hearts/card Qh.png"
-dest_files=["res://.godot/imported/card Qh.png-b53ff0a1dea0b0cc2fc42aa38565b5c2.ctex"]
+source_file="res://art/diamonds/card 1d.png"
+dest_files=["res://.godot/imported/card 1d.png-abd3e7f2b3dc622e96b64503e63ad4a5.ctex"]
 
 [params]
 
